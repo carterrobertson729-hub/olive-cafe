@@ -14,7 +14,7 @@ def page(fn,title,desc,body):
 <div class="check"></div>
 {body}
 <footer><div class="wrap fgrid"><div><b>The Olive Cafe</b><br>{S['addr1']}<br>{S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></div>
-<div>Breakfast &amp; lunch<br>Open daily 7 am – 3 pm</div>
+<div>Breakfast &amp; lunch<br>Open daily 7 am. Closes 3 pm, Fridays 8 pm</div>
 <div class="fine">Prices can change. Call us if you want to check something before you come in.</div></div></footer></body></html>''')
 def hours():
     return '<table class="hrs">'+''.join(f'<tr><td>{d}</td><td>{a} – {b}</td></tr>' for d,a,b in S['hours'])+'</table>'
