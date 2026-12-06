@@ -60,3 +60,9 @@ nav{gap:16px;flex-wrap:wrap}
 .status{display:none}
 .menu.one{max-width:1000px;padding-right:380px}
 @media(max-width:900px){.menu.one{padding-right:20px}}
+
+.hsec{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;padding:42px 20px}
+.hs h2{border-bottom:2px solid var(--wood);padding-bottom:6px}
+.more{display:inline-block;margin-top:12px;font-weight:700;color:var(--red)}
+.menu section[id]{scroll-margin-top:56px}
+@media(max-width:760px){.hsec{grid-template-columns:1fr}}
