@@ -6,11 +6,9 @@ def page(fn,title,desc,body):
     nav=''.join(f'<a href="{h}"{" class=on" if h==fn else ""}>{t}</a>' for h,t in NAV)
     open(fn,'w').write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="noindex">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css"></head><body>
 <header class="top"><a class="logo" href="index.html">{OLIVE}<span>The Olive Cafe</span></a>
-<button class="burger" aria-expanded="false">Menu</button><nav>{nav}<a class="call" href="tel:{S['tel']}">{S['phone']}</a></nav></header>
+<button class="burger" aria-expanded="false">Menu</button><nav>{nav}</nav><a class="call" href="tel:{S['tel']}">{S['phone']}</a></header>
 <div class="check"></div>
 {body}
 <footer><div class="wrap fgrid"><div><b>The Olive Cafe</b><br>{S['addr1']}<br>{S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></div>
@@ -35,11 +33,11 @@ def prev(items,n=4):
     return ''.join(f'<li><span class="n">{e(x[0])}</span>'+(f'<i></i><span class="p">{e(x[2])}</span>' if x[2] else '')+(f'<span class="d">{e(x[1])}</span>' if x[1] else '')+'</li>' for x in items[:n])
 PREV={'breakfast':F['breakfast'][0]['items'][1:5],'lunch':F['lunch'][0]['items']+F['lunch'][1]['items'][:2],'dinners':C['dinners']['items']}
 HSEC=''.join(f'<div class="hs"><h2>{n}</h2><ul class="mlist">{prev(PREV[i2],4)}</ul><a class="more" href="menu.html#{i2}">See all {n.lower()} →</a></div>' for (i2,n,_,_g) in TABS[:3])
-home=f'''<section class="hero"><div class="wrap"><p class="kick">St. John, Indiana</p><h1>The Olive Cafe</h1>
+home=f'''<section class="hero"><div class="wrap herogrid"><div><p class="kick">St. John, Indiana</p><h1>The Olive Cafe</h1>
 <p class="lead">A family-owned cafe for breakfast and lunch. Pancakes, waffles, skillets, sandwiches, and a few big dinner plates.</p>
-<p><a class="btn" href="menu.html">See the menu</a> <a class="btn alt" href="visit.html">Hours &amp; directions</a></p>
-</div></section>
-<section class="wrap strip"><img src="photos/pancakes.jpg" alt="Pancakes with banana and chocolate"><img src="photos/chickenwaffles.jpg" alt="Chicken and waffles"><img src="photos/frenchtoast.jpg" alt="French toast with blueberries"><img src="photos/skillet.jpg" alt="Breakfast skillet with eggs"></section>
+<p><a class="btn" href="menu.html">See the menu</a> <a class="btn alt" href="visit.html">Hours &amp; directions</a></p></div>
+<img class="heroimg" src="photos/chickenwaffles.jpg" alt="Chicken and waffles"></div></section>
+<section class="wrap strip"><img src="photos/pancakes.jpg" alt="Pancakes with banana and chocolate"><img src="photos/frenchtoast.jpg" alt="French toast with blueberries"><img src="photos/skillet.jpg" alt="Breakfast skillet with eggs"><img src="photos/sandwich.jpg" alt="Grilled sandwich with fruit"></section>
 <section class="wrap hsec">{HSEC}</section>
 <section class="band"><div class="wrap"><div><h2>Come by</h2><p>{S['addr1']}, {S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></p></div><div>{hours()}</div></div></section>'''
 page('index.html','The Olive Cafe | Breakfast & Lunch in St. John, IN','The Olive Cafe, 8412 Wicker Ave, St. John, Indiana. Family-owned breakfast and lunch. See the menu and hours.',home)
