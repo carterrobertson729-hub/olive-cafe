@@ -1,6 +1,7 @@
 import json,html
 S=json.load(open('content/site.json'));M=json.load(open('content/menu.json'))['cats'];e=html.escape
 NAV=[('index.html','Home'),('menu.html','Menu'),('visit.html','Visit')]
+FBICON='<svg class="fb" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#1877f2"/><path fill="#fff" d="M16.6 24v-8.8h2.9l.5-3.5h-3.4V9.5c0-1 .3-1.7 1.7-1.7H20V4.7c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.4v2.7H10v3.5h3.1V24z"/></svg>'
 OLIVE='<svg class="olive" viewBox="0 0 64 40" aria-hidden="true"><path d="M3 30 C20 28 38 20 60 8" fill="none" stroke="#5d6b27" stroke-width="2"/><g fill="#7d8c3a"><ellipse cx="14" cy="24" rx="7" ry="3" transform="rotate(-25 14 24)"/><ellipse cx="26" cy="19" rx="7" ry="3" transform="rotate(-30 26 19)"/><ellipse cx="38" cy="14" rx="7" ry="3" transform="rotate(-30 38 14)"/><ellipse cx="50" cy="9" rx="6" ry="2.6" transform="rotate(-30 50 9)"/></g><g fill="#4a5420"><ellipse cx="20" cy="32" rx="4" ry="5"/><ellipse cx="33" cy="27" rx="4" ry="5"/></g></svg>'
 def page(fn,title,desc,body):
     nav=''.join(f'<a href="{h}"{" class=on" if h==fn else ""}>{t}</a>' for h,t in NAV)
@@ -13,7 +14,7 @@ def page(fn,title,desc,body):
 {body}
 <footer><div class="wrap fgrid"><div><b>The Olive Cafe</b><br>{S['addr1']}<br>{S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></div>
 <div>Breakfast &amp; lunch<br>Open daily 7 am. Closes 3 pm, Fridays 8 pm</div>
-<div class="fine">Prices can change. Call us if you want to check something before you come in.</div></div></footer></body></html>''')
+<div><a class="fbfoot" href="https://www.facebook.com/olivecafein/" target="_blank" rel="noopener">{FBICON}<span>Follow us on Facebook</span></a><p class="fine">Prices can change. Call us if you want to check something before you come in.</p></div></div></footer></body></html>''')
 def hours():
     return '<table class="hrs">'+''.join(f'<tr><td>{d}</td><td>{a} – {b}</td></tr>' for d,a,b in S['hours'])+'</table>'
 def item(x):
@@ -39,7 +40,7 @@ home=f'''<section class="hero"><div class="wrap herogrid"><div><p class="kick">S
 <img class="heroimg" src="photos/pancakes.jpg" alt="Pancakes with banana and chocolate"></div></section>
 <section class="wrap strip"><img src="photos/chickenwaffles.jpg" alt="Chicken and waffles"><img src="photos/frenchtoast.jpg" alt="French toast with blueberries"><img src="photos/skillet.jpg" alt="Breakfast skillet with eggs"><img src="photos/sandwich.jpg" alt="Grilled sandwich with fruit"></section>
 <section class="wrap hsec">{HSEC}</section>
-<section class="band"><div class="wrap"><div><h2>Come by</h2><p>{S['addr1']}, {S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></p></div><div>{hours()}</div></div></section>'''
+<section class="band"><div class="wrap"><div><h2>Come by</h2><p>{S['addr1']}, {S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></p><p><a class="fbbtn" href="https://www.facebook.com/olivecafein/" target="_blank" rel="noopener">{FBICON}<span>Check us out on Facebook</span></a></p></div><div>{hours()}</div></div></section>'''
 page('index.html','The Olive Cafe | Breakfast & Lunch in St. John, IN','The Olive Cafe, 8412 Wicker Ave, St. John, Indiana. Family-owned breakfast and lunch. See the menu and hours.',home)
 jump=''.join(f'<a href="#{i}">{n}</a>' for i,n,_,_ in TABS)
 def grp(g):
