@@ -104,3 +104,12 @@ h1{font-weight:700}
 .fbbtn:hover{background:var(--sage)}
 .fbfoot{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:700;text-decoration:none}
 .fbfoot:hover span{text-decoration:underline}
+
+/* Bodoni Moda for headings, logo and menu item names */
+:root{--serif:'Bodoni Moda',Georgia,serif}
+h1,h2,h3,.logo,.phone,.menu h3,.mlist .n,.hs h2{font-family:'Bodoni Moda',Georgia,serif!important}
+h1{-webkit-text-stroke:0;font-weight:700;letter-spacing:-.5px}
+h2{font-weight:600}
+.logo{font-weight:700;font-size:22px}
+.mlist .n{font-weight:600;font-size:17px}
+.mlist .p{font-family:'Bodoni Moda',Georgia,serif;font-weight:600}

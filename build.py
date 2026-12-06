@@ -7,6 +7,8 @@ def page(fn,title,desc,body):
     nav=''.join(f'<a href="{h}"{" class=on" if h==fn else ""}>{t}</a>' for h,t in NAV)
     open(fn,'w').write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600;6..96,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css"></head><body>
 <header class="top"><a class="logo" href="index.html">{OLIVE}<span>The Olive Cafe</span></a>
 <button class="burger" aria-expanded="false">Menu</button><nav>{nav}</nav><a class="call" href="tel:{S['tel']}">{S['phone']}</a></header>
@@ -34,7 +36,7 @@ def prev(items,n=4):
     return ''.join(f'<li><span class="n">{e(x[0])}</span>'+(f'<i></i><span class="p">{e(x[2])}</span>' if x[2] else '')+(f'<span class="d">{e(x[1])}</span>' if x[1] else '')+'</li>' for x in items[:n])
 PREV={'breakfast':F['breakfast'][0]['items'][1:5],'lunch':F['lunch'][0]['items']+F['lunch'][1]['items'][:2],'dinners':C['dinners']['items']}
 HSEC=''.join(f'<div class="hs"><h2>{n}</h2><ul class="mlist">{prev(PREV[i2],4)}</ul><a class="more" href="menu.html#{i2}">See all {n.lower()} →</a></div>' for (i2,n,_,_g) in TABS[:3])
-home=f'''<section class="hero"><div class="wrap herogrid"><div><p class="kick">St. John, Indiana</p><h1>The Olive Cafe</h1>
+home=f'''<section class="hero"><div class="wrap herogrid"><div><h1>The Olive Cafe</h1>
 <p class="lead">A family-owned cafe for breakfast and lunch. Pancakes, waffles, skillets, sandwiches, and a few big dinner plates.</p>
 <p><a class="btn" href="menu.html">See the menu</a> <a class="btn alt" href="visit.html">Hours &amp; directions</a></p></div>
 <img class="heroimg" src="photos/pancakes.jpg" alt="Pancakes with banana and chocolate"></div></section>
