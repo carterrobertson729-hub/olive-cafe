@@ -36,6 +36,7 @@ home=f'''<section class="hero"><div class="wrap"><p class="kick">St. John, India
 <p class="lead">A family-owned cafe for breakfast and lunch. Pancakes, waffles, skillets, sandwiches, and a few big dinner plates.</p>
 <p><a class="btn" href="menu.html">See the menu</a> <a class="btn alt" href="visit.html">Hours &amp; directions</a></p>
 </div></section>
+<section class="wrap strip"><img src="photos/pancakes.jpg" alt="Pancakes with banana and chocolate"><img src="photos/chickenwaffles.jpg" alt="Chicken and waffles"><img src="photos/frenchtoast.jpg" alt="French toast with blueberries"><img src="photos/skillet.jpg" alt="Breakfast skillet with eggs"></section>
 <section class="wrap hsec">{HSEC}</section>
 <section class="band"><div class="wrap"><div><h2>Come by</h2><p>{S['addr1']}, {S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></p></div><div>{hours()}</div></div></section>'''
 page('index.html','The Olive Cafe | Breakfast & Lunch in St. John, IN','The Olive Cafe, 8412 Wicker Ave, St. John, Indiana. Family-owned breakfast and lunch. See the menu and hours.',home)
@@ -46,7 +47,7 @@ menu=f'''<section class="phead"><div class="wrap"><h1>Menu</h1></div></section><
 page('menu.html','Menu | The Olive Cafe, St. John, IN','Menu for The Olive Cafe: breakfast, lunch, dinners and drinks.',menu)
 q=S['map'].replace(' ','+')
 visit=f'''<section class="phead"><div class="wrap"><h1>Visit</h1></div></section><div class="wrap two"><div><h2>Hours</h2>{hours()}<h2>Where we are</h2><p>{S['addr1']}<br>{S['city']}<br><a class="phone" href="tel:{S['tel']}">{S['phone']}</a></p></div>
-<div><iframe class="map" title="Map" loading="lazy" src="https://www.google.com/maps?q={q}&output=embed"></iframe></div></div>'''
+<div><div class="vph"><img src="photos/exterior.jpg" alt="The Olive Cafe from the parking lot"><img src="photos/booths.jpg" alt="Dining room with booths"></div><iframe class="map" title="Map" loading="lazy" src="https://www.google.com/maps?q={q}&output=embed"></iframe></div></div>'''
 page('visit.html','Visit | The Olive Cafe, St. John, IN','Hours, address and phone for The Olive Cafe, 8412 Wicker Ave, St. John, Indiana.',visit)
 
 print('built')

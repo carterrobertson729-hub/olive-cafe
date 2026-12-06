@@ -66,3 +66,10 @@ nav{gap:16px;flex-wrap:wrap}
 .more{display:inline-block;margin-top:12px;font-weight:700;color:var(--red)}
 .menu section[id]{scroll-margin-top:56px}
 @media(max-width:760px){.hsec{grid-template-columns:1fr}}
+
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding-top:34px}
+.strip img,.vph img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border:1px solid var(--ink)}
+.vph{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}.vph img{aspect-ratio:4/3}
+.hsec{padding-top:30px}
+@media(max-width:760px){.strip{grid-template-columns:1fr 1fr}}
+.hrs+h2,.two h2:not(:first-child){margin-top:1.4em}
