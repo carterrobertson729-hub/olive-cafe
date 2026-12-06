@@ -1,0 +1,4 @@
+{"name":"The Olive Cafe","addr1":"8412 Wicker Ave","city":"St. John, IN 46373","phone":"(219) 365-2224","tel":"+12193652224",
+"hours":[["Sunday","7:00 am","3:00 pm"],["Monday","7:00 am","3:00 pm"],["Tuesday","7:00 am","3:00 pm"],["Wednesday","7:00 am","3:00 pm"],["Thursday","7:00 am","3:00 pm"],["Friday","7:00 am","3:00 pm"],["Saturday","7:00 am","3:00 pm"]],
+"open":{"0":[7,15],"1":[7,15],"2":[7,15],"3":[7,15],"4":[7,15],"5":[7,15],"6":[7,15]},
+"map":"The Olive Cafe, 8412 Wicker Ave, St. John, IN 46373"}
