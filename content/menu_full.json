@@ -1,0 +1,51 @@
+{
+"breakfast":[
+ {"name":"Eggs & House Specialties","note":"","items":[
+  ["2 Eggs","With ham, Italian sausage, bacon, sausage links, sausage patties or corned beef hash (extra charge for hash)","$9"],
+  ["Hash Stack","Hash browns topped with bacon, sausage, scrambled eggs, gravy and cheese, with cinnamon toast","$11"],
+  ["Lumberjack","Two eggs, two bacon strips, two sausage links, sliced ham, hash browns and two slices of cinnamon swirl French toast","$13"],
+  ["Fully Loaded Biscuits & Gravy","Biscuits covered with house sausage gravy, topped with cheddar cheese and bacon bits","$9"],
+  ["Cinnamon Swirl Slammer","Sausage, egg and cheese on cinnamon swirl French toast","$9"],
+  ["Steak & Eggs","",""],["Country-Fried Steak & Eggs","With gravy",""],["Chilaquiles","",""]]},
+ {"name":"Benedicts","note":"Served with hash browns or home fries.","items":[
+  ["Classic Benedict","Two poached eggs with ham on an English muffin, with hollandaise","$11"],
+  ["Irish Benedict","Two poached eggs with corned beef hash and Swiss on an English muffin, with hollandaise","$11"],
+  ["Country Benedict","Two poached eggs with sausage patties on a biscuit, topped with country gravy","$11"]]},
+ {"name":"Omelettes & Skillets","note":"","items":[
+  ["Denver","Ham, onion, green pepper and American cheese","$11"],
+  ["Greek","Gyros meat, onion, tomato, feta and tzatziki","$11"],
+  ["Spinach & Feta","Fresh spinach and crumbled feta","$10"],
+  ["Garden","Onion, tomato, green pepper, zucchini, mushroom, spinach, broccoli and Swiss","$11"],
+  ["Texas","Chorizo, jalapeno, onion, tomato and cheddar",""],
+  ["Steak","Skirt steak, blue cheese, peppers, onions and tomato",""],
+  ["Country","Country-fried steak, sausage gravy and American cheese",""],
+  ["Irish","Corned beef hash and Swiss",""],
+  ["Meat Lovers","Ham, bacon, sausage and American cheese",""]]},
+ {"name":"From the Griddle","note":"","items":[
+  ["Cinnamon Swirl French Toast Combo","Home-style cinnamon swirl French toast","$11"],
+  ["Chicken & Waffles","","$12"],
+  ["Buttermilk Pancakes","",""],["Waffles","",""],["Crepes","Strawberry or banana Nutella",""],["Stuffed French Toast","",""]]},
+ {"name":"Sandwiches & Lighter Fare","note":"","items":[
+  ["Egg, Bacon & Cheese Croissant","Served with hash browns","$10"],
+  ["Egg & Pepper Sandwich","Three scrambled eggs, green peppers and mozzarella on a sub roll, with hash browns or home fries","$10"],
+  ["Breakfast Burrito","Three eggs, chorizo, onion, tomato, jalapeno, pepper and mozzarella in a flour tortilla with mild red salsa, with hash browns, home fries, or rice and beans",""],
+  ["Ham & Egg Quesadilla","Ham, scrambled egg, onion and green peppers, with hash browns or home fries",""],
+  ["Oatmeal","Add strawberry, banana or blueberry for an extra charge","$4"],
+  ["Egg White Delight","","$9"],["Avocado Toast","",""]]},
+ {"name":"Weekday Breakfast Special","note":"","items":[
+  ["Monday to Friday Special","Two eggs, choice of bacon, sausage or ham, choice of potato, and toast or a pancake","$9"]]}
+],
+"lunch":[
+ {"name":"Chicken Sandwiches","note":"Sandwiches usually come with fries, fruit, mashed potatoes, coleslaw, rice or steamed vegetables.","items":[
+  ["California Chicken","Grilled chicken with bacon, avocado and cheddar","$12"],
+  ["Classic Chicken","Grilled chicken breast with lettuce, tomato and mayo","$11"]]},
+ {"name":"Classic Sandwiches & Clubs","note":"","items":[
+  ["Classic BLT","","$9"],["Classic Tuna","","$9"],["Tuna Melt","",""],["Chicken Salad","",""],["Egg Salad","",""],["Turkey","",""],["Ham","",""],["Grilled Cheese","",""],["Ham & Cheese","",""],["Turkey, Bacon & Swiss Club","",""],["BLT Club","",""]]},
+ {"name":"Hot Sandwiches & Specialties","note":"","items":[
+  ["Italian Beef","",""],
+  ["Reuben","Corned beef, sauerkraut and melted Swiss on rye",""],
+  ["Gyros Sandwich","Gyro meat, onion, tomato and tzatziki on pita",""],
+  ["Philly Cheese Steak","Thinly sliced steak or grilled chicken with peppers, onions, mozzarella and mushrooms",""],
+  ["Chipotle Cheese Steak","Steak or chicken with peppers, onions and mozzarella, with chipotle mayo",""],
+  ["Chorizo Cheese Steak","With poblano pepper, avocado and chipotle mayo",""]]}
+]}

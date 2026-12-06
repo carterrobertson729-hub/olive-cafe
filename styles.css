@@ -73,3 +73,13 @@ nav{gap:16px;flex-wrap:wrap}
 .hsec{padding-top:30px}
 @media(max-width:760px){.strip{grid-template-columns:1fr 1fr}}
 .hrs+h2,.two h2:not(:first-child){margin-top:1.4em}
+
+.menu h3{font:600 19px 'Lora',serif;color:var(--olive-d);margin:20px 0 2px}
+.grp:first-of-type h3{margin-top:10px}
+.menu.one{columns:1}
+.phead .sub{margin:10px 0 0;max-width:46em}
+.menu{columns:1;max-width:760px;margin:0}
+.menu section{padding-top:34px}
+.menu h2{border-bottom:2px solid var(--wood);padding-bottom:4px}
+.menu{max-width:1000px;margin:0 auto;padding:0 20px 50px}
+.menu>section{max-width:700px}
