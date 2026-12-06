@@ -49,3 +49,14 @@ h2{font-weight:600}
 .olive{display:none}
 .hero{background:var(--sage)}
 .btn,nav a.call{border-radius:0}
+
+.box{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);padding:20px;background:#fffdf3}
+.box:hover{border-color:var(--olive)}
+.box h2{border-bottom:2px solid var(--wood);padding-bottom:6px}
+.box span{color:var(--red);font-weight:700}
+.three{padding:42px 20px}
+.menu.one{columns:1;max-width:640px}
+nav{gap:16px;flex-wrap:wrap}
+.status{display:none}
+.menu.one{max-width:1000px;padding-right:380px}
+@media(max-width:900px){.menu.one{padding-right:20px}}
