@@ -36,8 +36,8 @@ HSEC=''.join(f'<div class="hs"><h2>{n}</h2><ul class="mlist">{prev(PREV[i2],4)}<
 home=f'''<section class="hero"><div class="wrap herogrid"><div><p class="kick">St. John, Indiana</p><h1>The Olive Cafe</h1>
 <p class="lead">A family-owned cafe for breakfast and lunch. Pancakes, waffles, skillets, sandwiches, and a few big dinner plates.</p>
 <p><a class="btn" href="menu.html">See the menu</a> <a class="btn alt" href="visit.html">Hours &amp; directions</a></p></div>
-<img class="heroimg" src="photos/chickenwaffles.jpg" alt="Chicken and waffles"></div></section>
-<section class="wrap strip"><img src="photos/pancakes.jpg" alt="Pancakes with banana and chocolate"><img src="photos/frenchtoast.jpg" alt="French toast with blueberries"><img src="photos/skillet.jpg" alt="Breakfast skillet with eggs"><img src="photos/sandwich.jpg" alt="Grilled sandwich with fruit"></section>
+<img class="heroimg" src="photos/pancakes.jpg" alt="Pancakes with banana and chocolate"></div></section>
+<section class="wrap strip"><img src="photos/chickenwaffles.jpg" alt="Chicken and waffles"><img src="photos/frenchtoast.jpg" alt="French toast with blueberries"><img src="photos/skillet.jpg" alt="Breakfast skillet with eggs"><img src="photos/sandwich.jpg" alt="Grilled sandwich with fruit"></section>
 <section class="wrap hsec">{HSEC}</section>
 <section class="band"><div class="wrap"><div><h2>Come by</h2><p>{S['addr1']}, {S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></p></div><div>{hours()}</div></div></section>'''
 page('index.html','The Olive Cafe | Breakfast & Lunch in St. John, IN','The Olive Cafe, 8412 Wicker Ave, St. John, Indiana. Family-owned breakfast and lunch. See the menu and hours.',home)
