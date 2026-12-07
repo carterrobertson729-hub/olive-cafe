@@ -1,6 +1,6 @@
 import json,html
 S=json.load(open('content/site.json'));M=json.load(open('content/menu.json'))['cats'];e=html.escape
-NAV=[('index.html','Home'),('menu.html','Menu'),('photos.html','Photos'),('visit.html','Visit')]
+NAV=[('index.html','Home'),('menu.html','Menu'),('visit.html','Visit'),('about.html','About')]
 FBICON='<svg class="fb" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#1877f2"/><path fill="#fff" d="M16.6 24v-8.8h2.9l.5-3.5h-3.4V9.5c0-1 .3-1.7 1.7-1.7H20V4.7c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.4v2.7H10v3.5h3.1V24z"/></svg>'
 OLIVE='<svg class="olive" viewBox="0 0 64 40" aria-hidden="true"><path d="M3 30 C20 28 38 20 60 8" fill="none" stroke="#5d6b27" stroke-width="2"/><g fill="#7d8c3a"><ellipse cx="14" cy="24" rx="7" ry="3" transform="rotate(-25 14 24)"/><ellipse cx="26" cy="19" rx="7" ry="3" transform="rotate(-30 26 19)"/><ellipse cx="38" cy="14" rx="7" ry="3" transform="rotate(-30 38 14)"/><ellipse cx="50" cy="9" rx="6" ry="2.6" transform="rotate(-30 50 9)"/></g><g fill="#4a5420"><ellipse cx="20" cy="32" rx="4" ry="5"/><ellipse cx="33" cy="27" rx="4" ry="5"/></g></svg>'
 def page(fn,title,desc,body):
@@ -56,11 +56,15 @@ page('menu.html','Menu | The Olive Cafe, St. John, IN','Menu for The Olive Cafe:
 
 PH=[('pancakes','Pancakes with banana and chocolate'),('exterior','The Olive Cafe on Wicker Ave'),('chickenwaffles','Chicken and waffles'),('booths','Dining room with booths'),('frenchtoast','French toast with blueberries'),('skillet','Breakfast skillet'),('sandwich','Grilled sandwich with fruit')]
 gal=''.join(f'<a href="photos/{n}.jpg" target="_blank" rel="noopener"><img src="photos/{n}.jpg" alt="{e(a)}" loading="lazy"></a>' for n,a in PH)
-photos=f'''<section class="phead"><div class="wrap"><h1>Photos</h1></div></section>
-<div class="wrap"><div class="gallery">{gal}</div>
-<div class="reviews"><h2>What people say</h2><p>Read what customers are saying, or leave your own review.</p>
-<p><a class="btn" href="https://www.google.com/maps?cid=15687488093522406692" target="_blank" rel="noopener">Reviews on Google</a> <a class="btn alt" href="https://www.facebook.com/olivecafein/" target="_blank" rel="noopener">Find us on Facebook</a></p></div></div>'''
-page('photos.html','Photos | The Olive Cafe, St. John, IN','Photos of the food and dining room at The Olive Cafe in St. John, Indiana.',photos)
+about=f'''<section class="phead"><div class="wrap"><h1>About</h1></div></section>
+<div class="wrap prose">
+<p>The Olive Cafe is a family-owned cafe on Wicker Avenue in St. John, Indiana, serving breakfast and lunch. It is the kind of place where you can come in for a plate of pancakes on a weekday morning or sit down to a full dinner on a Friday night.</p>
+<p>Breakfast is the heart of the menu. There are classic eggs with your choice of meat, Benedicts, omelettes and skillets, biscuits and gravy, and griddle plates like cinnamon swirl French toast, chicken and waffles, and pancakes with banana and chocolate. At lunch you will find chicken sandwiches, clubs, a Reuben, gyros, and Philly-style steak sandwiches.</p>
+<p>On Fridays the cafe stays open until 8, and there is a dinner menu with rib eye, barbecue ribs, lake perch, grilled salmon, jumbo shrimp and more, each served with soup or salad. There are also $5 student meals, a $5 kids menu, and a senior menu, so it works for the whole family.</p>
+<p>Coffee and soft drinks come with free refills when you order a meal, and the daily specials are posted on the cafe's <a href="https://www.facebook.com/olivecafein/" target="_blank" rel="noopener">Facebook page</a>.</p>
+<p>You will find us at 8412 Wicker Ave. Stop in, or call <a href="tel:{S['tel']}">{S['phone']}</a>.</p>
+<h2 class="ph2">Photos</h2><div class="gallery">{gal}</div></div>'''
+page('about.html','About | The Olive Cafe, St. John, IN','About The Olive Cafe, a family-owned breakfast and lunch cafe on Wicker Ave in St. John, Indiana. Photos of the food and dining room.',about)
 q=S['map'].replace(' ','+')
 visit=f'''<section class="phead"><div class="wrap"><h1>Visit</h1></div></section><div class="wrap two"><div><h2>Hours</h2>{hours()}<h2>Where we are</h2><p>{S['addr1']}<br>{S['city']}<br><a class="phone" href="tel:{S['tel']}">{S['phone']}</a></p></div>
 <div><div class="vph"><img src="photos/exterior.jpg" alt="The Olive Cafe from the parking lot"><img src="photos/booths.jpg" alt="Dining room with booths"></div><iframe class="map" title="Map" loading="lazy" src="https://www.google.com/maps?q={q}&output=embed"></iframe></div></div>'''

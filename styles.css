@@ -120,3 +120,13 @@ h2{font-weight:600}
 .reviews{background:var(--sage);border:1px solid var(--line);padding:26px;margin:20px 0 50px}
 .reviews h2{margin-top:0}
 @media(max-width:760px){.gallery{columns:2}}
+
+.prose{max-width:720px;margin:0;padding-top:30px}
+.prose p{font-size:17px;line-height:1.7;margin:0 0 1.1em}
+.prose a{color:var(--red)}
+.ph2{margin-top:1.6em}
+.wrap.prose{max-width:1000px}
+.prose>p{max-width:720px}
+.reviews{display:none}
+.wrap.prose{margin:0 auto;padding-left:20px;padding-right:20px}
+.prose .gallery{padding-bottom:50px}
