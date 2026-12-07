@@ -8,7 +8,7 @@ def page(fn,title,desc,body):
     open(fn,'w').write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600;6..96,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css"></head><body>
 <header class="top"><a class="logo" href="index.html">{OLIVE}<span>The Olive Cafe</span></a>
 <button class="burger" aria-expanded="false">Menu</button><nav>{nav}</nav><a class="call" href="tel:{S['tel']}">{S['phone']}</a></header>
@@ -54,7 +54,7 @@ menu=f'''<section class="phead"><div class="wrap"><h1>Menu</h1><p class="sub">Da
 <div class="wrap menu">{secs}<p class="fine">Menu typed from the printed menu and may be out of date. Items without a price: please ask.</p></div>'''
 page('menu.html','Menu | The Olive Cafe, St. John, IN','Menu for The Olive Cafe: breakfast, lunch, dinners and drinks.',menu)
 
-PH=[('pancakes','Pancakes with banana and chocolate'),('exterior','The Olive Cafe on Wicker Ave'),('chickenwaffles','Chicken and waffles'),('booths','Dining room with booths'),('frenchtoast','French toast with blueberries'),('skillet','Breakfast skillet'),('sandwich','Grilled sandwich with fruit')]
+PH=[('pancakes','Pancakes with banana and chocolate'),('exterior','The Olive Cafe on Wicker Ave'),('chickenwaffles','Chicken and waffles'),('booths','Dining room with booths'),('frenchtoast','French toast with blueberries'),('skillet','Breakfast skillet'),('sandwich','Grilled sandwich with fruit'),('frenchsandwich','Ham and cheese on French toast'),('breakfastplate','Eggs, bacon, sausage and hash browns'),('dining2','Dining room by the windows'),('avocadotoast','Avocado toast with fruit'),('wrap','Chicken wrap with fries')]
 gal=''.join(f'<a href="photos/{n}.jpg" target="_blank" rel="noopener"><img src="photos/{n}.jpg" alt="{e(a)}" loading="lazy"></a>' for n,a in PH)
 about=f'''<section class="phead"><div class="wrap"><h1>About</h1></div></section>
 <div class="wrap prose">

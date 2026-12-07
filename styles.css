@@ -130,3 +130,16 @@ h2{font-weight:600}
 .reviews{display:none}
 .wrap.prose{margin:0 auto;padding-left:20px;padding-right:20px}
 .prose .gallery{padding-bottom:50px}
+
+/* Playfair Display for the main green headings; menu names and prices back to plain */
+h1,h2,h3,.logo,.hs h2,.menu h3{font-family:'Playfair Display',Georgia,serif!important;font-weight:700}
+h1{letter-spacing:0}
+h2,h3{font-weight:600}
+.phone{font-family:Arial,Helvetica,sans-serif!important;font-weight:700}
+.mlist .n{font-family:Arial,Helvetica,sans-serif!important;font-weight:700;font-size:16px}
+.mlist .p{font-family:Arial,Helvetica,sans-serif!important;font-weight:700}
+.gallery{columns:auto!important;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:20px 0 10px}
+.gallery a{margin:0!important;border:1px solid var(--ink)}
+.gallery img{aspect-ratio:1/1;object-fit:cover;width:100%;display:block}
+@media(max-width:900px){.gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.gallery{grid-template-columns:repeat(2,1fr)}}
