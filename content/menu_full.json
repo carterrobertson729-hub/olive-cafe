@@ -13,10 +13,10 @@
   ["Country Benedict","Two poached eggs with sausage patties on a biscuit, topped with country gravy","$11"]]},
  {"name":"Omelettes & Skillets","note":"","items":[
   ["Denver","Ham, onion, green pepper and American cheese","$11"],
-  ["Greek","Gyros meat, onion, tomato, feta and tzatziki","$11"],
+  ["Greek","Gyro meat, onion, tomato, feta and tzatziki","$11"],
   ["Spinach & Feta","Fresh spinach and crumbled feta","$10"],
   ["Garden","Onion, tomato, green pepper, zucchini, mushroom, spinach, broccoli and Swiss","$11"],
-  ["Texas","Chorizo, jalapeno, onion, tomato and cheddar",""],
+  ["Texas","Chorizo, jalapeño, onion, tomato and cheddar",""],
   ["Steak","Skirt steak, blue cheese, peppers, onions and tomato",""],
   ["Country","Country-fried steak, sausage gravy and American cheese",""],
   ["Irish","Corned beef hash and Swiss",""],
@@ -28,7 +28,7 @@
  {"name":"Sandwiches & Lighter Fare","note":"","items":[
   ["Egg, Bacon & Cheese Croissant","Served with hash browns","$10"],
   ["Egg & Pepper Sandwich","Three scrambled eggs, green peppers and mozzarella on a sub roll, with hash browns or home fries","$10"],
-  ["Breakfast Burrito","Three eggs, chorizo, onion, tomato, jalapeno, pepper and mozzarella in a flour tortilla with mild red salsa, with hash browns, home fries, or rice and beans",""],
+  ["Breakfast Burrito","Three eggs, chorizo, onion, tomato, jalapeño, pepper and mozzarella in a flour tortilla with mild red salsa, with hash browns, home fries, or rice and beans",""],
   ["Ham & Egg Quesadilla","Ham, scrambled egg, onion and green peppers, with hash browns or home fries",""],
   ["Oatmeal","Add strawberry, banana or blueberry for an extra charge","$4"],
   ["Egg White Delight","","$9"],["Avocado Toast","",""]]},
@@ -45,7 +45,7 @@
   ["Italian Beef","",""],
   ["Reuben","Corned beef, sauerkraut and melted Swiss on rye",""],
   ["Gyros Sandwich","Gyro meat, onion, tomato and tzatziki on pita",""],
-  ["Philly Cheese Steak","Thinly sliced steak or grilled chicken with peppers, onions, mozzarella and mushrooms",""],
+  ["Philly Cheesesteak","Thinly sliced steak or grilled chicken with peppers, onions, mozzarella and mushrooms",""],
   ["Chipotle Cheese Steak","Steak or chicken with peppers, onions and mozzarella, with chipotle mayo",""],
   ["Chorizo Cheese Steak","With poblano pepper, avocado and chipotle mayo",""]]}
 ]}

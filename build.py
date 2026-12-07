@@ -15,7 +15,7 @@ def page(fn,title,desc,body):
 <div class="check"></div>
 {body}
 <footer><div class="wrap fgrid"><div><b>The Olive Cafe</b><br>{S['addr1']}<br>{S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></div>
-<div>Breakfast &amp; lunch<br>Open daily 7 am. Closes 3 pm, Fridays 8 pm</div>
+<div>Breakfast &amp; lunch<br>Open daily 7 am–3 pm, Fridays until 8 pm</div>
 <div><a class="fbfoot" href="https://www.facebook.com/olivecafein/" target="_blank" rel="noopener">{FBICON}<span>Follow us on Facebook</span></a><p class="fine">Prices can change. Call us if you want to check something before you come in.</p></div></div></footer><script>var b=document.querySelector('.burger'),n=document.querySelector('header nav');b.addEventListener('click',function(){{var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)}})</script></body></html>''')
 def hours():
     return '<table class="hrs">'+''.join(f'<tr><td>{d}</td><td>{a} – {b}</td></tr>' for d,a,b in S['hours'])+'</table>'
@@ -28,14 +28,14 @@ F=json.load(open('content/menu_full.json'))
 st=C['student']['items'];kids=C['kids']['items']
 bk=[x for x in st if x[0].startswith('Breakfast')];lu=[x for x in st if not x[0].startswith('Breakfast')]
 FB='https://www.facebook.com/olivecafein/'
-TABS=[('breakfast','Breakfast','',F['breakfast']+[{'name':'$5 Student Breakfasts','note':'Eggs, meat and a side.','items':bk},{'name':'Kids Breakfast','note':'$5 kids meals, 12 and under. With bacon or sausage.','items':kids[:3]}]),
-('lunch','Lunch','',F['lunch']+[{'name':'$5 Student Lunch','note':'Pick one.','items':lu},{'name':'Kids Lunch','note':'$5 kids meals, 12 and under. With fruit or fries.','items':kids[3:]}]),
+TABS=[('breakfast','Breakfast','',F['breakfast']+[{'name':'$5 Student Breakfasts','note':'Eggs, meat and a side.','items':bk},{'name':'Kids Breakfast','note':'$5 kids’ meals for children 12 and under. Served with bacon or sausage.','items':kids[:3]}]),
+('lunch','Lunch','',F['lunch']+[{'name':'$5 Student Lunch','note':'Pick one.','items':lu},{'name':'Kids Lunch','note':'$5 kids’ meals for children 12 and under. Served with fruit or fries.','items':kids[3:]}]),
 ('dinners','Dinners','',[{'name':'','note':C['dinners']['note'],'items':C['dinners']['items']}]),
 ('drinks','Drinks','',[{'name':'','note':C['drinks']['note'],'items':C['drinks']['items']}])]
 def prev(items,n=4):
     return ''.join(f'<li><span class="n">{e(x[0])}</span>'+(f'<i></i><span class="p">{e(x[2])}</span>' if x[2] else '')+(f'<span class="d">{e(x[1])}</span>' if x[1] else '')+'</li>' for x in items[:n])
 PREV={'breakfast':F['breakfast'][0]['items'][1:5],'lunch':F['lunch'][0]['items']+F['lunch'][1]['items'][:2],'dinners':C['dinners']['items']}
-HSEC=''.join(f'<div class="hs"><h2>{n}</h2><ul class="mlist">{prev(PREV[i2],4)}</ul><a class="more" href="menu.html#{i2}">See all {n.lower()} →</a></div>' for (i2,n,_,_g) in TABS[:3])
+HSEC=''.join(f'<div class="hs"><h2>{n}</h2><ul class="mlist">{prev(PREV[i2],4)}</ul><a class="more" href="menu.html#{i2}">View full {n.lower()} menu →</a></div>' for (i2,n,_,_g) in TABS[:3])
 home=f'''<section class="hero"><div class="wrap herogrid"><div><h1>The Olive Cafe</h1>
 <p class="lead">A family-owned cafe for breakfast and lunch. Pancakes, waffles, skillets, sandwiches, and a few big dinner plates.</p>
 <p><a class="btn" href="menu.html">See the menu</a> <a class="btn alt" href="visit.html">Hours &amp; directions</a></p></div>
@@ -51,7 +51,7 @@ def grp(g):
     return f'<div class="grp">{h}{nt}<ul class="mlist">{"".join(item(x) for x in g["items"])}</ul></div>'
 secs=''.join(f'<section id="{i}"><h2>{n}</h2>{"".join(grp(g) for g in gs)}</section>' for i,n,_,gs in TABS)
 menu=f'''<section class="phead"><div class="wrap"><h1>Menu</h1><p class="sub">Daily specials are posted on our <a href="{FB}">Facebook page</a>. Senior menu available (most plates $10, with soup and a side). Just ask.</p></div></section><div class="jump"><div class="wrap">{jump}</div></div>
-<div class="wrap menu">{secs}<p class="fine">Menu typed from the printed menu and may be out of date. Items without a price: please ask.</p></div>'''
+<div class="wrap menu">{secs}<p class="fine">Menu transcribed from the printed menu and may be out of date. Please ask about items without listed prices.</p></div>'''
 page('menu.html','Menu | The Olive Cafe, St. John, IN','Menu for The Olive Cafe: breakfast, lunch, dinners and drinks.',menu)
 
 PH=[('pancakes','Pancakes with banana and chocolate'),('exterior','The Olive Cafe on Wicker Ave'),('chickenwaffles','Chicken and waffles'),('booths','Dining room with booths'),('frenchtoast','French toast with blueberries'),('skillet','Breakfast skillet'),('sandwich','Grilled sandwich with fruit'),('frenchsandwich','Ham and cheese on French toast'),('breakfastplate','Eggs, bacon, sausage and hash browns'),('dining2','Dining room by the windows'),('avocadotoast','Avocado toast with fruit'),('wrap','Chicken wrap with fries')]
@@ -60,8 +60,8 @@ about=f'''<section class="phead"><div class="wrap"><h1>About</h1></div></section
 <div class="wrap prose">
 <p>The Olive Cafe is a family-owned cafe on Wicker Avenue in St. John, Indiana, serving breakfast and lunch. It is the kind of place where you can come in for a plate of pancakes on a weekday morning or sit down to a full dinner on a Friday night.</p>
 <p>Breakfast is the heart of the menu. There are classic eggs with your choice of meat, Benedicts, omelettes and skillets, biscuits and gravy, and griddle plates like cinnamon swirl French toast, chicken and waffles, and pancakes with banana and chocolate. At lunch you will find chicken sandwiches, clubs, a Reuben, gyros, and Philly-style steak sandwiches.</p>
-<p>On Fridays the cafe stays open until 8, and there is a dinner menu with rib eye, barbecue ribs, lake perch, grilled salmon, jumbo shrimp and more, each served with soup or salad. There are also $5 student meals, a $5 kids menu, and a senior menu, so it works for the whole family.</p>
-<p>Coffee and soft drinks come with free refills when you order a meal, and the daily specials are posted on the cafe's <a href="https://www.facebook.com/olivecafein/" target="_blank" rel="noopener">Facebook page</a>.</p>
+<p>On Fridays, the cafe stays open until 8 pm and offers a dinner menu with ribeye, barbecue ribs, lake perch, grilled salmon, jumbo shrimp and more, each served with soup or salad. There are also $5 student meals, a $5 kids menu, and a senior menu, so it works for the whole family.</p>
+<p>Coffee and soft drinks include free refills with a meal, and the daily specials are posted on the cafe's <a href="https://www.facebook.com/olivecafein/" target="_blank" rel="noopener">Facebook page</a>.</p>
 <p>You will find us at 8412 Wicker Ave. Stop in, or call <a href="tel:{S['tel']}">{S['phone']}</a>.</p>
 <h2 class="ph2">Photos</h2><div class="gallery">{gal}</div></div>'''
 page('about.html','About | The Olive Cafe, St. John, IN','About The Olive Cafe, a family-owned breakfast and lunch cafe on Wicker Ave in St. John, Indiana. Photos of the food and dining room.',about)
