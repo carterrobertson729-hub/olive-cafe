@@ -113,3 +113,10 @@ h2{font-weight:600}
 .logo{font-weight:700;font-size:22px}
 .mlist .n{font-weight:600;font-size:17px}
 .mlist .p{font-family:'Bodoni Moda',Georgia,serif;font-weight:600}
+
+.gallery{columns:3;column-gap:14px;padding:34px 0 10px}
+.gallery a{display:block;margin:0 0 14px;break-inside:avoid;border:1px solid var(--ink)}
+.gallery img{width:100%;display:block}
+.reviews{background:var(--sage);border:1px solid var(--line);padding:26px;margin:20px 0 50px}
+.reviews h2{margin-top:0}
+@media(max-width:760px){.gallery{columns:2}}

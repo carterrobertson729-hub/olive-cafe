@@ -1,6 +1,6 @@
 import json,html
 S=json.load(open('content/site.json'));M=json.load(open('content/menu.json'))['cats'];e=html.escape
-NAV=[('index.html','Home'),('menu.html','Menu'),('visit.html','Visit')]
+NAV=[('index.html','Home'),('menu.html','Menu'),('photos.html','Photos'),('visit.html','Visit')]
 FBICON='<svg class="fb" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#1877f2"/><path fill="#fff" d="M16.6 24v-8.8h2.9l.5-3.5h-3.4V9.5c0-1 .3-1.7 1.7-1.7H20V4.7c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.4v2.7H10v3.5h3.1V24z"/></svg>'
 OLIVE='<svg class="olive" viewBox="0 0 64 40" aria-hidden="true"><path d="M3 30 C20 28 38 20 60 8" fill="none" stroke="#5d6b27" stroke-width="2"/><g fill="#7d8c3a"><ellipse cx="14" cy="24" rx="7" ry="3" transform="rotate(-25 14 24)"/><ellipse cx="26" cy="19" rx="7" ry="3" transform="rotate(-30 26 19)"/><ellipse cx="38" cy="14" rx="7" ry="3" transform="rotate(-30 38 14)"/><ellipse cx="50" cy="9" rx="6" ry="2.6" transform="rotate(-30 50 9)"/></g><g fill="#4a5420"><ellipse cx="20" cy="32" rx="4" ry="5"/><ellipse cx="33" cy="27" rx="4" ry="5"/></g></svg>'
 def page(fn,title,desc,body):
@@ -53,6 +53,14 @@ secs=''.join(f'<section id="{i}"><h2>{n}</h2>{"".join(grp(g) for g in gs)}</sect
 menu=f'''<section class="phead"><div class="wrap"><h1>Menu</h1><p class="sub">Daily specials are posted on our <a href="{FB}">Facebook page</a>. Senior menu available (most plates $10, with soup and a side). Just ask.</p></div></section><div class="jump"><div class="wrap">{jump}</div></div>
 <div class="wrap menu">{secs}<p class="fine">Menu typed from the printed menu and may be out of date. Items without a price: please ask.</p></div>'''
 page('menu.html','Menu | The Olive Cafe, St. John, IN','Menu for The Olive Cafe: breakfast, lunch, dinners and drinks.',menu)
+
+PH=[('pancakes','Pancakes with banana and chocolate'),('exterior','The Olive Cafe on Wicker Ave'),('chickenwaffles','Chicken and waffles'),('booths','Dining room with booths'),('frenchtoast','French toast with blueberries'),('skillet','Breakfast skillet'),('sandwich','Grilled sandwich with fruit')]
+gal=''.join(f'<a href="photos/{n}.jpg" target="_blank" rel="noopener"><img src="photos/{n}.jpg" alt="{e(a)}" loading="lazy"></a>' for n,a in PH)
+photos=f'''<section class="phead"><div class="wrap"><h1>Photos</h1></div></section>
+<div class="wrap"><div class="gallery">{gal}</div>
+<div class="reviews"><h2>What people say</h2><p>Read what customers are saying, or leave your own review.</p>
+<p><a class="btn" href="https://www.google.com/maps?cid=15687488093522406692" target="_blank" rel="noopener">Reviews on Google</a> <a class="btn alt" href="https://www.facebook.com/olivecafein/" target="_blank" rel="noopener">Find us on Facebook</a></p></div></div>'''
+page('photos.html','Photos | The Olive Cafe, St. John, IN','Photos of the food and dining room at The Olive Cafe in St. John, Indiana.',photos)
 q=S['map'].replace(' ','+')
 visit=f'''<section class="phead"><div class="wrap"><h1>Visit</h1></div></section><div class="wrap two"><div><h2>Hours</h2>{hours()}<h2>Where we are</h2><p>{S['addr1']}<br>{S['city']}<br><a class="phone" href="tel:{S['tel']}">{S['phone']}</a></p></div>
 <div><div class="vph"><img src="photos/exterior.jpg" alt="The Olive Cafe from the parking lot"><img src="photos/booths.jpg" alt="Dining room with booths"></div><iframe class="map" title="Map" loading="lazy" src="https://www.google.com/maps?q={q}&output=embed"></iframe></div></div>'''
