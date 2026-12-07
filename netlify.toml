@@ -1,0 +1,7 @@
+# Netlify rebuilds the site on every push and whenever the owner clicks "Update website now" in their Google Sheet.
+[build]
+  command = "python3 build.py"
+  publish = "."
+
+[build.environment]
+  PYTHON_VERSION = "3.11"

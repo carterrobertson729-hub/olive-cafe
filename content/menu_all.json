@@ -1,0 +1,760 @@
+{
+ "tabs": [
+  {
+   "id": "breakfast",
+   "name": "Breakfast",
+   "groups": [
+    {
+     "name": "Eggs & House Specialties",
+     "note": "",
+     "items": [
+      {
+       "name": "2 Eggs",
+       "desc": "With ham, Italian sausage, bacon, sausage links, sausage patties or corned beef hash (extra charge for hash)",
+       "price": "$9",
+       "home": false
+      },
+      {
+       "name": "Hash Stack",
+       "desc": "Hash browns topped with bacon, sausage, scrambled eggs, gravy and cheese, with cinnamon toast",
+       "price": "$11",
+       "home": true
+      },
+      {
+       "name": "Lumberjack",
+       "desc": "Two eggs, two bacon strips, two sausage links, sliced ham, hash browns and two slices of cinnamon swirl French toast",
+       "price": "$13",
+       "home": true
+      },
+      {
+       "name": "Fully Loaded Biscuits & Gravy",
+       "desc": "Biscuits covered with house sausage gravy, topped with cheddar cheese and bacon bits",
+       "price": "$9",
+       "home": true
+      },
+      {
+       "name": "Cinnamon Swirl Slammer",
+       "desc": "Sausage, egg and cheese on cinnamon swirl French toast",
+       "price": "$9",
+       "home": true
+      },
+      {
+       "name": "Steak & Eggs",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Country-Fried Steak & Eggs",
+       "desc": "With gravy",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Chilaquiles",
+       "desc": "",
+       "price": "",
+       "home": false
+      }
+     ]
+    },
+    {
+     "name": "Benedicts",
+     "note": "Served with hash browns or home fries.",
+     "items": [
+      {
+       "name": "Classic Benedict",
+       "desc": "Two poached eggs with ham on an English muffin, with hollandaise",
+       "price": "$11",
+       "home": false
+      },
+      {
+       "name": "Irish Benedict",
+       "desc": "Two poached eggs with corned beef hash and Swiss on an English muffin, with hollandaise",
+       "price": "$11",
+       "home": false
+      },
+      {
+       "name": "Country Benedict",
+       "desc": "Two poached eggs with sausage patties on a biscuit, topped with country gravy",
+       "price": "$11",
+       "home": false
+      }
+     ]
+    },
+    {
+     "name": "Omelettes & Skillets",
+     "note": "",
+     "items": [
+      {
+       "name": "Denver",
+       "desc": "Ham, onion, green pepper and American cheese",
+       "price": "$11",
+       "home": false
+      },
+      {
+       "name": "Greek",
+       "desc": "Gyro meat, onion, tomato, feta and tzatziki",
+       "price": "$11",
+       "home": false
+      },
+      {
+       "name": "Spinach & Feta",
+       "desc": "Fresh spinach and crumbled feta",
+       "price": "$10",
+       "home": false
+      },
+      {
+       "name": "Garden",
+       "desc": "Onion, tomato, green pepper, zucchini, mushroom, spinach, broccoli and Swiss",
+       "price": "$11",
+       "home": false
+      },
+      {
+       "name": "Texas",
+       "desc": "Chorizo, jalapeño, onion, tomato and cheddar",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Steak",
+       "desc": "Skirt steak, blue cheese, peppers, onions and tomato",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Country",
+       "desc": "Country-fried steak, sausage gravy and American cheese",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Irish",
+       "desc": "Corned beef hash and Swiss",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Meat Lovers",
+       "desc": "Ham, bacon, sausage and American cheese",
+       "price": "",
+       "home": false
+      }
+     ]
+    },
+    {
+     "name": "From the Griddle",
+     "note": "",
+     "items": [
+      {
+       "name": "Cinnamon Swirl French Toast Combo",
+       "desc": "Home-style cinnamon swirl French toast",
+       "price": "$11",
+       "home": false
+      },
+      {
+       "name": "Chicken & Waffles",
+       "desc": "",
+       "price": "$12",
+       "home": false
+      },
+      {
+       "name": "Buttermilk Pancakes",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Waffles",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Crepes",
+       "desc": "Strawberry or banana Nutella",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Stuffed French Toast",
+       "desc": "",
+       "price": "",
+       "home": false
+      }
+     ]
+    },
+    {
+     "name": "Sandwiches & Lighter Fare",
+     "note": "",
+     "items": [
+      {
+       "name": "Egg, Bacon & Cheese Croissant",
+       "desc": "Served with hash browns",
+       "price": "$10",
+       "home": false
+      },
+      {
+       "name": "Egg & Pepper Sandwich",
+       "desc": "Three scrambled eggs, green peppers and mozzarella on a sub roll, with hash browns or home fries",
+       "price": "$10",
+       "home": false
+      },
+      {
+       "name": "Breakfast Burrito",
+       "desc": "Three eggs, chorizo, onion, tomato, jalapeño, pepper and mozzarella in a flour tortilla with mild red salsa, with hash browns, home fries, or rice and beans",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Ham & Egg Quesadilla",
+       "desc": "Ham, scrambled egg, onion and green peppers, with hash browns or home fries",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Oatmeal",
+       "desc": "Add strawberry, banana or blueberry for an extra charge",
+       "price": "$4",
+       "home": false
+      },
+      {
+       "name": "Egg White Delight",
+       "desc": "",
+       "price": "$9",
+       "home": false
+      },
+      {
+       "name": "Avocado Toast",
+       "desc": "",
+       "price": "",
+       "home": false
+      }
+     ]
+    },
+    {
+     "name": "Weekday Breakfast Special",
+     "note": "",
+     "items": [
+      {
+       "name": "Monday to Friday Special",
+       "desc": "Two eggs, choice of bacon, sausage or ham, choice of potato, and toast or a pancake",
+       "price": "$9",
+       "home": false
+      }
+     ]
+    },
+    {
+     "name": "$5 Student Breakfasts",
+     "note": "Eggs, meat and a side.",
+     "items": [
+      {
+       "name": "Breakfast #1",
+       "desc": "1 pancake, 1 egg, 1 bacon, 1 sausage link",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Breakfast #2",
+       "desc": "1 French toast, 1 egg, 1 bacon, 1 sausage link",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Breakfast #3",
+       "desc": "1/2 waffle, 1 egg, 1 bacon, 1 sausage link",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Breakfast #4",
+       "desc": "2 eggs, hash browns, 1 bacon, 1 sausage link",
+       "price": "",
+       "home": false
+      }
+     ]
+    },
+    {
+     "name": "Kids Breakfast",
+     "note": "$5 kids’ meals for children 12 and under. Served with bacon or sausage.",
+     "items": [
+      {
+       "name": "Two Eggs Any Style",
+       "desc": "With bacon or sausage",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Mickey Mouse Pancake",
+       "desc": "With bacon or sausage",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Thick Cut French Toast",
+       "desc": "With bacon or sausage",
+       "price": "",
+       "home": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lunch",
+   "name": "Lunch",
+   "groups": [
+    {
+     "name": "Chicken Sandwiches",
+     "note": "Sandwiches usually come with fries, fruit, mashed potatoes, coleslaw, rice or steamed vegetables.",
+     "items": [
+      {
+       "name": "California Chicken",
+       "desc": "Grilled chicken with bacon, avocado and cheddar",
+       "price": "$12",
+       "home": true
+      },
+      {
+       "name": "Classic Chicken",
+       "desc": "Grilled chicken breast with lettuce, tomato and mayo",
+       "price": "$11",
+       "home": true
+      }
+     ]
+    },
+    {
+     "name": "Classic Sandwiches & Clubs",
+     "note": "",
+     "items": [
+      {
+       "name": "Classic BLT",
+       "desc": "",
+       "price": "$9",
+       "home": true
+      },
+      {
+       "name": "Classic Tuna",
+       "desc": "",
+       "price": "$9",
+       "home": true
+      },
+      {
+       "name": "Tuna Melt",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Chicken Salad",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Egg Salad",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Turkey",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Ham",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Grilled Cheese",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Ham & Cheese",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Turkey, Bacon & Swiss Club",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "BLT Club",
+       "desc": "",
+       "price": "",
+       "home": false
+      }
+     ]
+    },
+    {
+     "name": "Hot Sandwiches & Specialties",
+     "note": "",
+     "items": [
+      {
+       "name": "Italian Beef",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Reuben",
+       "desc": "Corned beef, sauerkraut and melted Swiss on rye",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Gyros Sandwich",
+       "desc": "Gyro meat, onion, tomato and tzatziki on pita",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Philly Cheesesteak",
+       "desc": "Thinly sliced steak or grilled chicken with peppers, onions, mozzarella and mushrooms",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Chipotle Cheese Steak",
+       "desc": "Steak or chicken with peppers, onions and mozzarella, with chipotle mayo",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Chorizo Cheese Steak",
+       "desc": "With poblano pepper, avocado and chipotle mayo",
+       "price": "",
+       "home": false
+      }
+     ]
+    },
+    {
+     "name": "$5 Student Lunch",
+     "note": "Pick one.",
+     "items": [
+      {
+       "name": "2 Tacos",
+       "desc": "Chicken, pork or beef",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Hamburger & Fries",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "2 Hot Dogs & Fries",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Grilled Cheese & Fries",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Walking Taco",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Cheese Fries",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Chili Cheese Fries",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Slice of Pizza",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Cheese Sticks",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Onion Rings",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Nachos & Cheese",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Chicken Tenders",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Cheese Quesadilla",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "1/2 Salad & Soup",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Pizza Bites",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "1/2 Wrap & Fries",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "1/2 Sandwich & Fries",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Spaghetti",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Corn Dogs & Fries",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Cheese Curds",
+       "desc": "",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Taquitos",
+       "desc": "",
+       "price": "",
+       "home": false
+      }
+     ]
+    },
+    {
+     "name": "Kids Lunch",
+     "note": "$5 kids’ meals for children 12 and under. Served with fruit or fries.",
+     "items": [
+      {
+       "name": "Chicken Tenders (2)",
+       "desc": "With fruit or fries",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Grilled Cheese",
+       "desc": "With fruit or fries",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Hamburger",
+       "desc": "With fruit or fries",
+       "price": "",
+       "home": false
+      },
+      {
+       "name": "Hot Dog",
+       "desc": "With fruit or fries",
+       "price": "",
+       "home": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dinners",
+   "name": "Dinners",
+   "groups": [
+    {
+     "name": "",
+     "note": "Served with your choice of soup or salad.",
+     "items": [
+      {
+       "name": "Lake Perch",
+       "desc": "Fried or grilled",
+       "price": "$12",
+       "home": true
+      },
+      {
+       "name": "Cod",
+       "desc": "Fried or grilled",
+       "price": "$12",
+       "home": true
+      },
+      {
+       "name": "Grilled Salmon",
+       "desc": "",
+       "price": "$13",
+       "home": true
+      },
+      {
+       "name": "Grilled Tilapia",
+       "desc": "",
+       "price": "$12",
+       "home": true
+      },
+      {
+       "name": "Jumbo Fried Shrimp",
+       "desc": "Breaded and fried",
+       "price": "$12",
+       "home": false
+      },
+      {
+       "name": "Butt Steak Dinner",
+       "desc": "",
+       "price": "$12",
+       "home": false
+      },
+      {
+       "name": "Buffalo Chicken Tenders",
+       "desc": "",
+       "price": "$11",
+       "home": false
+      },
+      {
+       "name": "Ribeye",
+       "desc": "",
+       "price": "$17",
+       "home": false
+      },
+      {
+       "name": "Skirt Steak",
+       "desc": "",
+       "price": "$15",
+       "home": false
+      },
+      {
+       "name": "Barbecue Ribs",
+       "desc": "",
+       "price": "$12",
+       "home": false
+      },
+      {
+       "name": "Chicken Parmesan",
+       "desc": "",
+       "price": "$12",
+       "home": false
+      },
+      {
+       "name": "Pork Chops",
+       "desc": "Fried or grilled",
+       "price": "$12",
+       "home": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drinks",
+   "name": "Drinks",
+   "groups": [
+    {
+     "name": "",
+     "note": "Free refills with meals.",
+     "items": [
+      {
+       "name": "Coffee or Hot Tea",
+       "desc": "Caffeinated or decaf",
+       "price": "$2.50",
+       "home": false
+      },
+      {
+       "name": "Tazo Premium Hot Tea",
+       "desc": "",
+       "price": "$2.50",
+       "home": false
+      },
+      {
+       "name": "Soft Drinks",
+       "desc": "Coca-Cola products",
+       "price": "$2.50",
+       "home": false
+      },
+      {
+       "name": "Fruit Juice",
+       "desc": "Orange, tomato or apple",
+       "price": "$2.50",
+       "home": false
+      },
+      {
+       "name": "Lemonade or Fresh Brewed Iced Tea",
+       "desc": "",
+       "price": "$2.50",
+       "home": false
+      },
+      {
+       "name": "Milk",
+       "desc": "",
+       "price": "$2.50",
+       "home": false
+      },
+      {
+       "name": "Chocolate Milk or Hot Chocolate",
+       "desc": "",
+       "price": "$3",
+       "home": false
+      },
+      {
+       "name": "Mexican Sodas, Jarritos",
+       "desc": "",
+       "price": "$2.75",
+       "home": false
+      },
+      {
+       "name": "Horchata",
+       "desc": "",
+       "price": "$2.75",
+       "home": false
+      },
+      {
+       "name": "Milk Shakes",
+       "desc": "Strawberry, chocolate, Oreo Mint, turtle or Reese's",
+       "price": "$3",
+       "home": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
