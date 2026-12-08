@@ -1,9 +1,11 @@
-import json,html,sheet_loader
+import json,html,os,sheet_loader
 e=html.escape
 S=json.load(open('content/site.json'))
 TABS=json.load(open('content/menu_all.json'))['tabs']
 # If sheet.json has a sheet_id, menu/hours/phone/address come from the Google Sheet (see docs/).
 S,TABS=sheet_loader.apply(S,TABS,'')
+# Netlify sets URL to the site's address at build time; link previews need an absolute image address.
+BASE=(os.environ.get('URL') or '').rstrip('/')+'/' if os.environ.get('URL') else ''
 FB=S.get('facebook') or 'https://www.facebook.com/olivecafein/'
 NAV=[('index.html','Home'),('menu.html','Menu'),('visit.html','Visit'),('about.html','About')]
 FBICON='<svg class="fb" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#1877f2"/><path fill="#fff" d="M16.6 24v-8.8h2.9l.5-3.5h-3.4V9.5c0-1 .3-1.7 1.7-1.7H20V4.7c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.4v2.7H10v3.5h3.1V24z"/></svg>'
@@ -13,6 +15,9 @@ def page(fn,title,desc,body):
     nav=''.join(f'<a href="{h}"{" class=on" if h==fn else ""}>{t}</a>' for h,t in NAV)
     open(fn,'w').write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="icon" type="image/png" sizes="48x48" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The Olive Cafe"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{BASE}og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="{BASE}{'' if fn=='index.html' else fn}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{BASE}og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css"></head><body>
