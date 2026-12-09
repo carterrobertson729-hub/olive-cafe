@@ -16,7 +16,11 @@ b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttr
 addEventListener('scroll',function(){var c=window.pageYOffset;
 if(c>y&&c>120&&!n.classList.contains('open')){h.classList.add('hide');document.body.classList.add('hdr-hidden')}
 else if(c<y||c<=120){h.classList.remove('hide');document.body.classList.remove('hdr-hidden')}
-y=c},{passive:true});"""
+y=c},{passive:true});
+var sl=document.querySelectorAll('.slide');if(sl.length){var si=0,ct=document.querySelector('.rcount');
+function show(k){si=(k+sl.length)%sl.length;sl.forEach(function(s,n){s.classList.toggle('on',n===si)});ct.textContent=(si+1)+' of '+sl.length}
+document.querySelector('.rprev').addEventListener('click',function(){show(si-1)});document.querySelector('.rnext').addEventListener('click',function(){show(si+1)});
+document.documentElement.classList.add('js')}"""
 def page(fn,title,desc,body):
     ann=f'<div class="ann"><div class="wrap">{e(S["announcement"])}</div></div>' if S.get('announcement') else ''
     nav=''.join(f'<a href="{h}"{" class=on" if h==fn else ""}>{t}</a>' for h,t in NAV)
@@ -63,7 +67,8 @@ CARD_HTML=''.join(f'<a class="card" href="menu.html#{i2}"><img src="photos/{ph}.
 REEL=[('pancakes','Pancakes with banana and chocolate','p1'),('avocadotoast','Avocado toast with fruit','p2'),('skillet','Breakfast skillet','p4'),('frenchsandwich','Ham and cheese on French toast','p5'),('frenchtoast','French toast with berries','p8')]
 COLLAGE=''.join(f'<img class="ph {c}" src="photos/{n}.jpg" alt="{e(a)}" loading="lazy">' for n,a,c in REEL)
 RV=json.load(open('content/reviews.json'))
-REVIEWS=''.join(f'<figure class="rev"><blockquote>{"<br>".join(e(x) for x in r["text"].split(chr(10)))}</blockquote><figcaption><a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["name"])}</a><span>Google review</span></figcaption></figure>' for r in RV['reviews'])
+NREV=len(RV['reviews'])
+REVIEWS=''.join(f'<figure class="slide{" on" if n==0 else ""}"><blockquote>{"<br>".join(e(x) for x in r["text"].split(chr(10)))}</blockquote><figcaption>&mdash; <a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["name"])}</a> <span>on Google</span></figcaption></figure>' for n,r in enumerate(RV['reviews']))
 DIV='<div class="wrap"><div class="divider"><span></span>'+OLIVE.replace('class="olive"','class="dv"')+'<span></span></div></div>'
 home=f'''<section class="hero"><div class="wrap herogrid"><div><h1>The Olive Cafe</h1>
 <p class="lead">A family-owned cafe for breakfast and lunch. Pancakes, waffles, skillets, sandwiches, and a few big dinner plates.</p>
@@ -76,8 +81,9 @@ home=f'''<section class="hero"><div class="wrap herogrid"><div><h1>The Olive Caf
 <section class="wrap cards">{CARD_HTML}</section>
 <section class="quoteband"><div class="wrap"><div class="collage">{COLLAGE}
 <div class="qcard"><div class="qmark">&ldquo;</div><p class="q">{e(S.get('quote',''))}</p><p class="qby">&mdash; {e(S.get('quote_by',''))}</p></div></div></div></section>
-<section class="wrap revsec"><h2>What people are saying</h2><div class="rgrid"><img class="rimg" src="photos/exterior.jpg" alt="The Olive Cafe on Wicker Ave"><div class="rcols">{REVIEWS}</div></div>
-<p class="rmore"><a class="btn alt" href="{RV['maps']}" target="_blank" rel="noopener">See all our reviews on Google Maps</a></p></section>
+<section class="wrap revw"><div class="revgrid"><img class="revimg" src="photos/breakfastplate.jpg" alt="Eggs, bacon, sausage and hash browns" loading="lazy">
+<div class="revtext"><h2>Reviews</h2><div class="slides">{REVIEWS}</div>
+<div class="revnav"><button type="button" class="rprev" aria-label="Previous review">&#8249;</button><span class="rcount" aria-live="polite">1 of {NREV}</span><button type="button" class="rnext" aria-label="Next review">&#8250;</button></div></div></div></section>
 <section class="band"><div class="wrap"><div><h2>Come by</h2><p>{S['addr1']}, {S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></p><p><a class="fbbtn" href="{FB}" target="_blank" rel="noopener">{FBICON}<span>Check us out on Facebook</span></a></p></div><div>{hours()}</div></div></section>'''
 page('index.html','The Olive Cafe | Breakfast & Lunch in St. John, IN','The Olive Cafe, 8412 Wicker Ave, St. John, Indiana. Family-owned breakfast and lunch. See the menu and hours.',home)
 jump=''.join(f'<a href="#{t["id"]}">{e(t["name"])}</a>' for t in TABS)

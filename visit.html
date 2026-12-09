@@ -19,4 +19,8 @@ b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttr
 addEventListener('scroll',function(){var c=window.pageYOffset;
 if(c>y&&c>120&&!n.classList.contains('open')){h.classList.add('hide');document.body.classList.add('hdr-hidden')}
 else if(c<y||c<=120){h.classList.remove('hide');document.body.classList.remove('hdr-hidden')}
-y=c},{passive:true});</script></body></html>
+y=c},{passive:true});
+var sl=document.querySelectorAll('.slide');if(sl.length){var si=0,ct=document.querySelector('.rcount');
+function show(k){si=(k+sl.length)%sl.length;sl.forEach(function(s,n){s.classList.toggle('on',n===si)});ct.textContent=(si+1)+' of '+sl.length}
+document.querySelector('.rprev').addEventListener('click',function(){show(si-1)});document.querySelector('.rnext').addEventListener('click',function(){show(si+1)});
+document.documentElement.classList.add('js')}</script></body></html>
