@@ -62,6 +62,8 @@ ids={t['id'] for t in TABS}
 CARD_HTML=''.join(f'<a class="card" href="menu.html#{i2}"><img src="photos/{ph}.jpg" alt="{e(alt)}"><div class="cap"><h3>{n}</h3><span>See full {n.lower()} menu &rarr;</span></div></a>' for i2,n,ph,alt in CARDS if i2 in ids)
 REEL=[('pancakes','Pancakes with banana and chocolate','p1'),('avocadotoast','Avocado toast with fruit','p2'),('skillet','Breakfast skillet','p4'),('frenchsandwich','Ham and cheese on French toast','p5'),('frenchtoast','French toast with berries','p8')]
 COLLAGE=''.join(f'<img class="ph {c}" src="photos/{n}.jpg" alt="{e(a)}" loading="lazy">' for n,a,c in REEL)
+RV=json.load(open('content/reviews.json'))
+REVIEWS=''.join(f'<figure class="rev"><blockquote>{"<br>".join(e(x) for x in r["text"].split(chr(10)))}</blockquote><figcaption><a href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["name"])}</a><span>Google review</span></figcaption></figure>' for r in RV['reviews'])
 DIV='<div class="wrap"><div class="divider"><span></span>'+OLIVE.replace('class="olive"','class="dv"')+'<span></span></div></div>'
 home=f'''<section class="hero"><div class="wrap herogrid"><div><h1>The Olive Cafe</h1>
 <p class="lead">A family-owned cafe for breakfast and lunch. Pancakes, waffles, skillets, sandwiches, and a few big dinner plates.</p>
@@ -74,6 +76,8 @@ home=f'''<section class="hero"><div class="wrap herogrid"><div><h1>The Olive Caf
 <section class="wrap cards">{CARD_HTML}</section>
 <section class="quoteband"><div class="wrap"><div class="collage">{COLLAGE}
 <div class="qcard"><div class="qmark">&ldquo;</div><p class="q">{e(S.get('quote',''))}</p><p class="qby">&mdash; {e(S.get('quote_by',''))}</p></div></div></div></section>
+<section class="wrap revsec"><h2>What people are saying</h2><div class="rgrid"><img class="rimg" src="photos/exterior.jpg" alt="The Olive Cafe on Wicker Ave"><div class="rcols">{REVIEWS}</div></div>
+<p class="rmore"><a class="btn alt" href="{RV['maps']}" target="_blank" rel="noopener">See all our reviews on Google Maps</a></p></section>
 <section class="band"><div class="wrap"><div><h2>Come by</h2><p>{S['addr1']}, {S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></p><p><a class="fbbtn" href="{FB}" target="_blank" rel="noopener">{FBICON}<span>Check us out on Facebook</span></a></p></div><div>{hours()}</div></div></section>'''
 page('index.html','The Olive Cafe | Breakfast & Lunch in St. John, IN','The Olive Cafe, 8412 Wicker Ave, St. John, Indiana. Family-owned breakfast and lunch. See the menu and hours.',home)
 jump=''.join(f'<a href="#{t["id"]}">{e(t["name"])}</a>' for t in TABS)

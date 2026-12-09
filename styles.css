@@ -207,3 +207,20 @@ section[id]{scroll-margin-top:56px}
 .mh{padding:34px 20px 0;text-align:center}.mh h2{font-size:34px;margin:0 0 8px}.mh p{margin:0;font-size:18px;color:var(--mute)}
 .cards{padding-top:24px}
 @media(max-width:760px){.mh h2{font-size:28px}.mh p{font-size:16px}}
+
+/* Reviews: photo of the cafe beside Google review cards (text only) */
+.revsec{padding:56px 20px 50px}.revsec h2{font-size:34px;margin:0 0 26px;text-align:center}
+.rgrid{display:grid;grid-template-columns:1fr 2fr;gap:28px;align-items:start}
+.rimg{width:100%;height:100%;min-height:320px;object-fit:cover;object-position:50% 40%;border:1px solid var(--ink);display:block;position:sticky;top:90px}
+.rcols{columns:2;column-gap:20px}
+.rev{break-inside:avoid;margin:0 0 20px;padding:20px 20px 16px;background:#fffdf3;border:1px solid var(--line)}
+.rev blockquote{margin:0 0 14px;font-size:16.5px;line-height:1.6}
+.rev figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:15px}
+.rev figcaption a{font-weight:700;color:var(--olive-d)}.rev figcaption a:hover{color:var(--red)}
+.rev figcaption span{color:var(--mute);font-size:13px}
+.rmore{text-align:center;margin:12px 0 0}
+@media(max-width:900px){.rgrid{grid-template-columns:1fr}.rimg{position:static;min-height:0;height:240px}.rcols{columns:1}}
+.rimg{height:auto;min-height:0;aspect-ratio:1/1;object-position:32% 50%}
+.rmore{margin-top:30px}
+@media(max-width:900px){.rimg{aspect-ratio:auto;height:240px;object-position:50% 50%}}
+.rimg{position:static}
