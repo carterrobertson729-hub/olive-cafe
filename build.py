@@ -70,6 +70,7 @@ home=f'''<section class="hero"><div class="wrap herogrid"><div><h1>The Olive Caf
 <section class="wrap aboutus"><div class="au-text"><h2>About us</h2><p>{e(S.get('about_home',''))}</p><a class="more" href="about.html">Read our story &rarr;</a></div>
 <img class="au-img" src="photos/booths.jpg" alt="Dining room with booths"></section>
 {DIV}
+<div class="wrap mh"><h2>Our Menu</h2><p>Breakfast, lunch and dinner. Pick one to see everything.</p></div>
 <section class="wrap cards">{CARD_HTML}</section>
 <section class="quoteband"><div class="wrap"><div class="collage">{COLLAGE}
 <div class="qcard"><div class="qmark">&ldquo;</div><p class="q">{e(S.get('quote',''))}</p><p class="qby">&mdash; {e(S.get('quote_by',''))}</p></div></div></div></section>

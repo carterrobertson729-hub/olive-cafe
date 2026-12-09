@@ -202,3 +202,8 @@ section[id]{scroll-margin-top:56px}
 /* Darker dividing lines on the home page */
 .hero{border-bottom:2px solid #a39f78}
 .quoteband{border-top:2px solid #a39f78}
+
+/* Heading above the home page menu cards */
+.mh{padding:34px 20px 0;text-align:center}.mh h2{font-size:34px;margin:0 0 8px}.mh p{margin:0;font-size:18px;color:var(--mute)}
+.cards{padding-top:24px}
+@media(max-width:760px){.mh h2{font-size:28px}.mh p{font-size:16px}}
