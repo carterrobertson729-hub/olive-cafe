@@ -10,6 +10,13 @@ FB=S.get('facebook') or 'https://www.facebook.com/olivecafein/'
 NAV=[('index.html','Home'),('menu.html','Menu'),('visit.html','Visit'),('about.html','About')]
 FBICON='<svg class="fb" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#1877f2"/><path fill="#fff" d="M16.6 24v-8.8h2.9l.5-3.5h-3.4V9.5c0-1 .3-1.7 1.7-1.7H20V4.7c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.4v2.7H10v3.5h3.1V24z"/></svg>'
 OLIVE='<svg class="olive" viewBox="0 0 64 40" aria-hidden="true"><path d="M3 30 C20 28 38 20 60 8" fill="none" stroke="#5d6b27" stroke-width="2"/><g fill="#7d8c3a"><ellipse cx="14" cy="24" rx="7" ry="3" transform="rotate(-25 14 24)"/><ellipse cx="26" cy="19" rx="7" ry="3" transform="rotate(-30 26 19)"/><ellipse cx="38" cy="14" rx="7" ry="3" transform="rotate(-30 38 14)"/><ellipse cx="50" cy="9" rx="6" ry="2.6" transform="rotate(-30 50 9)"/></g><g fill="#4a5420"><ellipse cx="20" cy="32" rx="4" ry="5"/><ellipse cx="33" cy="27" rx="4" ry="5"/></g></svg>'
+SCRIPT="""var b=document.querySelector('.burger'),n=document.querySelector('header nav'),h=document.querySelector('.sitehead'),y=0,r=document.documentElement;
+function hh(){r.style.setProperty('--hh',h.offsetHeight+'px')}hh();addEventListener('resize',hh);
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);hh()});
+addEventListener('scroll',function(){var c=window.pageYOffset;
+if(c>y&&c>120&&!n.classList.contains('open')){h.classList.add('hide');document.body.classList.add('hdr-hidden')}
+else if(c<y||c<=120){h.classList.remove('hide');document.body.classList.remove('hdr-hidden')}
+y=c},{passive:true});"""
 def page(fn,title,desc,body):
     ann=f'<div class="ann"><div class="wrap">{e(S["announcement"])}</div></div>' if S.get('announcement') else ''
     nav=''.join(f'<a href="{h}"{" class=on" if h==fn else ""}>{t}</a>' for h,t in NAV)
@@ -21,13 +28,13 @@ def page(fn,title,desc,body):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css"></head><body>
-<header class="top"><a class="logo" href="index.html">{OLIVE}<span>The Olive Cafe</span></a>
+<div class="sitehead"><header class="top"><a class="logo" href="index.html">{OLIVE}<span>The Olive Cafe</span></a>
 <button class="burger" aria-expanded="false">Menu</button><nav>{nav}</nav><a class="call" href="tel:{S['tel']}">{S['phone']}</a></header>
-<div class="check"></div>
+<div class="check"></div></div>
 {ann}{body}
 <footer><div class="wrap fgrid"><div><b>The Olive Cafe</b><br>{S['addr1']}<br>{S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></div>
 <div>Breakfast &amp; lunch<br>{hsum()}</div>
-<div><a class="fbfoot" href="{FB}" target="_blank" rel="noopener">{FBICON}<span>Follow us on Facebook</span></a><p class="fine">Prices can change. Call us if you want to check something before you come in.</p></div></div></footer><script>var b=document.querySelector('.burger'),n=document.querySelector('header nav');b.addEventListener('click',function(){{var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)}})</script></body></html>''')
+<div><a class="fbfoot" href="{FB}" target="_blank" rel="noopener">{FBICON}<span>Follow us on Facebook</span></a><p class="fine">Prices can change. Call us if you want to check something before you come in.</p></div></div></footer><script>{SCRIPT}</script></body></html>''')
 def span(a,b):
     return f'{a} – {b}' if a and b else 'Closed'
 def hours():

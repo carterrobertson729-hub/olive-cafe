@@ -164,7 +164,7 @@ h2,h3{font-weight:600}
 @media(max-width:760px){.aboutus{grid-template-columns:1fr;gap:22px;padding-top:36px}.cards{grid-template-columns:1fr}.card{aspect-ratio:4/3}.q{font-size:22px}.track img{width:200px;height:150px}}
 .quoteband{padding:64px 0}
 .collage{position:relative;height:560px}
-.collage .ph{position:absolute;object-fit:cover;border:1px solid var(--ink);display:block;animation:bob 7s ease-in-out infinite}
+.collage .ph{position:absolute;object-fit:cover;border:1px solid var(--ink);display:block;}
 .p1{left:0;top:6px;width:210px;height:160px}
 .p2{left:70px;top:200px;width:190px;height:250px;animation-delay:-2s}
 .p3{left:10px;bottom:0;width:200px;height:120px;animation-delay:-4s}
@@ -175,7 +175,6 @@ h2,h3{font-weight:600}
 .p8{right:300px;bottom:0;width:150px;height:110px;animation-delay:-2.5s}
 .collage .qcard{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(480px,44%);margin:0;text-align:center;z-index:2}
 .q{font-size:30px}
-@keyframes bob{50%{transform:translateY(-8px)}}
 @media(max-width:760px){.collage{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .collage .ph{position:static;width:100%!important;height:130px!important;animation:none}
 .collage .qcard{position:static;transform:none;grid-column:1/-1;grid-row:1;width:auto;margin:0 0 18px}.p7,.p8{display:none}.q{font-size:22px}}
@@ -193,3 +192,13 @@ h2,h3{font-weight:600}
 .collage .qcard{top:44%;width:min(460px,42%)}
 .q{font-size:28px}
 @media(max-width:760px){.collage{height:auto}.collage .ph{height:120px!important}.p8{display:block;margin-left:0;grid-column:1/-1;height:110px!important}.collage .qcard{top:auto;width:auto!important}}
+
+/* Header stays reachable: hides while scrolling down, comes back as soon as you scroll up */
+.sitehead{position:sticky;top:0;z-index:50;background:var(--cream);transition:transform .25s ease}
+.sitehead.hide{transform:translateY(-100%)}
+.jump{top:var(--hh,0px);transition:top .25s ease}
+body.hdr-hidden .jump{top:0}
+section[id]{scroll-margin-top:56px}
+/* Darker dividing lines on the home page */
+.hero{border-bottom:2px solid #a39f78}
+.quoteband{border-top:2px solid #a39f78}
