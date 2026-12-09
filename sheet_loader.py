@@ -71,7 +71,7 @@ def apply(site, tabs, base):
                 d, a, b = _parts(val, 3)
                 if d:
                     hours.append([d, a, b])
-            elif key in ('phone', 'city', 'facebook', 'announcement', 'name'):
+            elif key in ('phone', 'city', 'facebook', 'announcement', 'name', 'about_home', 'quote', 'quote_by'):
                 site[key] = val
             elif key == 'address':
                 site['addr1'] = val

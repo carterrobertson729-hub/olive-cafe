@@ -144,3 +144,52 @@ h2,h3{font-weight:600}
 @media(max-width:900px){.gallery{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:560px){.gallery{grid-template-columns:repeat(2,1fr)}}
 .ann{background:var(--olive-d);color:#fff;text-align:center;padding:9px 0;font:600 15px/1.4 Arial,sans-serif}
+
+/* Home page: About us, menu cards, quote with photos, divider */
+.aboutus{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center;padding:56px 20px 34px}
+.au-text h2{font-size:34px;margin:0 0 14px}.au-text p{font-size:19px;line-height:1.65;margin:0 0 14px;max-width:34em}
+.au-img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--ink);display:block}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:20px 20px 52px}
+.card{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;border:1px solid var(--ink);text-decoration:none;color:#fff}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.card .cap{position:absolute;left:0;right:0;bottom:0;padding:60px 20px 20px;background:linear-gradient(transparent,rgba(30,36,10,.88))}
+.card h3{font-size:30px;margin:0 0 6px;color:#fff!important}.card span{font:700 15px Arial,sans-serif;border-bottom:1px solid #fff;padding-bottom:2px}
+.quoteband{background:var(--sage);padding:56px 0 48px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.qcard{max-width:760px;margin:0 auto 34px;text-align:center}.qmark{font:700 80px/0.6 Georgia,serif;color:var(--olive);height:34px}
+.q{font:600 28px/1.4 'Playfair Display',Georgia,serif;margin:10px 0 12px;color:var(--olive-d)}.qby{font:15px Arial,sans-serif;margin:0 0 16px}
+.dots i{display:inline-block;width:9px;height:9px;border-radius:50%;border:1px solid var(--olive-d);margin:0 4px}.dots i.on{background:var(--olive-d)}
+.reel{overflow:hidden}.track{display:flex;gap:14px;width:max-content;animation:slide 40s linear infinite}
+.track img{width:260px;height:190px;object-fit:cover;border:1px solid var(--ink);display:block}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media(max-width:760px){.aboutus{grid-template-columns:1fr;gap:22px;padding-top:36px}.cards{grid-template-columns:1fr}.card{aspect-ratio:4/3}.q{font-size:22px}.track img{width:200px;height:150px}}
+.quoteband{padding:64px 0}
+.collage{position:relative;height:560px}
+.collage .ph{position:absolute;object-fit:cover;border:1px solid var(--ink);display:block;animation:bob 7s ease-in-out infinite}
+.p1{left:0;top:6px;width:210px;height:160px}
+.p2{left:70px;top:200px;width:190px;height:250px;animation-delay:-2s}
+.p3{left:10px;bottom:0;width:200px;height:120px;animation-delay:-4s}
+.p4{right:0;top:0;width:200px;height:250px;animation-delay:-1s}
+.p5{right:60px;top:290px;width:210px;height:150px;animation-delay:-3s}
+.p6{right:0;bottom:0;width:190px;height:110px;animation-delay:-5s}
+.p7{left:300px;top:0;width:150px;height:110px;animation-delay:-6s}
+.p8{right:300px;bottom:0;width:150px;height:110px;animation-delay:-2.5s}
+.collage .qcard{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(480px,44%);margin:0;text-align:center;z-index:2}
+.q{font-size:30px}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@media(max-width:760px){.collage{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.collage .ph{position:static;width:100%!important;height:130px!important;animation:none}
+.collage .qcard{position:static;transform:none;grid-column:1/-1;grid-row:1;width:auto;margin:0 0 18px}.p7,.p8{display:none}.q{font-size:22px}}
+.divider{display:flex;align-items:center;gap:18px;padding:6px 0 0}
+.divider span{flex:1;height:1px;background:var(--olive);opacity:.45}
+.dv{width:54px;height:34px;display:block}
+.aboutus{padding-bottom:30px}.cards{padding-top:34px}
+.quoteband{padding:48px 0}
+.collage{height:400px}
+.p1{left:0;top:0;width:190px;height:140px}
+.p2{left:60px;top:170px;width:170px;height:220px}
+.p4{right:0;top:0;width:190px;height:210px}
+.p5{right:70px;top:240px;width:200px;height:150px}
+.p8{right:auto;left:50%;margin-left:-80px;bottom:0;width:160px;height:84px}
+.collage .qcard{top:44%;width:min(460px,42%)}
+.q{font-size:28px}
+@media(max-width:760px){.collage{height:auto}.collage .ph{height:120px!important}.p8{display:block;margin-left:0;grid-column:1/-1;height:110px!important}.collage .qcard{top:auto;width:auto!important}}

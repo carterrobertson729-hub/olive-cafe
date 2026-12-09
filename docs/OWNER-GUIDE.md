@@ -20,14 +20,13 @@ Then click **Website > Update website now**.
 ## Remove an item
 Right-click the row number on the left and choose **Delete row**. Then update the website.
 
-## Show an item on the home page
-Type **Y** in the last column. Up to 4 items per section show on the home page.
-
 ## Change your hours, phone or put up a message
 Open the **Info** tab.
 - Hours: change the times in the `hours` rows. For a closed day write `Monday | |`.
 - Message (like "Closed Thanksgiving" or "Fish fry this Friday"): type it in the `announcement` row. It shows
   as a bar across the top of every page. Delete the text to remove the bar.
+- Home page text: the `about_home` row is the short About us paragraph, and `quote` and `quote_by` are the
+  quote in the middle of the photos.
 
 ## Please don't
 - Rename the tabs (Menu, Groups, Info) or the first column of the Info tab.

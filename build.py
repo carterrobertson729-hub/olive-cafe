@@ -50,20 +50,22 @@ def item(x):
     return f'<li><span class="n">{e(n)}</span>{pr}{dd}</li>'
 def prev(items):
     return ''.join(item(x) for x in items)
-# Home page previews: items marked Y in the sheet's "Show on home page" column (first 4 if none marked).
-HOME=[]
-for t in TABS:
-    its=[x for g in t['groups'] for x in g['items']]
-    pick=[x for x in its if x['home']][:4]
-    if pick: HOME.append((t,pick))
-if not HOME: HOME=[(t,[x for g in t['groups'] for x in g['items']][:4]) for t in TABS[:3]]
-HSEC=''.join(f'<div class="hs"><h2>{e(t["name"])}</h2><ul class="mlist">{prev(p)}</ul><a class="more" href="menu.html#{t["id"]}">View full {e(t["name"].lower())} menu →</a></div>' for t,p in HOME[:3])
+CARDS=[('breakfast','Breakfast','frenchtoast','French toast with blueberries'),('lunch','Lunch','sandwich','Grilled sandwich with fruit'),('dinners','Dinner','dining2','The dining room')]
+ids={t['id'] for t in TABS}
+CARD_HTML=''.join(f'<a class="card" href="menu.html#{i2}"><img src="photos/{ph}.jpg" alt="{e(alt)}"><div class="cap"><h3>{n}</h3><span>See full {n.lower()} menu &rarr;</span></div></a>' for i2,n,ph,alt in CARDS if i2 in ids)
+REEL=[('pancakes','Pancakes with banana and chocolate','p1'),('avocadotoast','Avocado toast with fruit','p2'),('skillet','Breakfast skillet','p4'),('frenchsandwich','Ham and cheese on French toast','p5'),('frenchtoast','French toast with berries','p8')]
+COLLAGE=''.join(f'<img class="ph {c}" src="photos/{n}.jpg" alt="{e(a)}" loading="lazy">' for n,a,c in REEL)
+DIV='<div class="wrap"><div class="divider"><span></span>'+OLIVE.replace('class="olive"','class="dv"')+'<span></span></div></div>'
 home=f'''<section class="hero"><div class="wrap herogrid"><div><h1>The Olive Cafe</h1>
 <p class="lead">A family-owned cafe for breakfast and lunch. Pancakes, waffles, skillets, sandwiches, and a few big dinner plates.</p>
 <p><a class="btn" href="menu.html">See the menu</a> <a class="btn alt" href="visit.html">Hours &amp; directions</a></p></div>
 <img class="heroimg" src="photos/pancakes.jpg" alt="Pancakes with banana and chocolate"></div></section>
-<section class="wrap strip"><img src="photos/chickenwaffles.jpg" alt="Chicken and waffles"><img src="photos/frenchtoast.jpg" alt="French toast with blueberries"><img src="photos/skillet.jpg" alt="Breakfast skillet with eggs"><img src="photos/sandwich.jpg" alt="Grilled sandwich with fruit"></section>
-<section class="wrap hsec">{HSEC}</section>
+<section class="wrap aboutus"><div class="au-text"><h2>About us</h2><p>{e(S.get('about_home',''))}</p><a class="more" href="about.html">Read our story &rarr;</a></div>
+<img class="au-img" src="photos/booths.jpg" alt="Dining room with booths"></section>
+{DIV}
+<section class="wrap cards">{CARD_HTML}</section>
+<section class="quoteband"><div class="wrap"><div class="collage">{COLLAGE}
+<div class="qcard"><div class="qmark">&ldquo;</div><p class="q">{e(S.get('quote',''))}</p><p class="qby">&mdash; {e(S.get('quote_by',''))}</p></div></div></div></section>
 <section class="band"><div class="wrap"><div><h2>Come by</h2><p>{S['addr1']}, {S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></p><p><a class="fbbtn" href="{FB}" target="_blank" rel="noopener">{FBICON}<span>Check us out on Facebook</span></a></p></div><div>{hours()}</div></div></section>'''
 page('index.html','The Olive Cafe | Breakfast & Lunch in St. John, IN','The Olive Cafe, 8412 Wicker Ave, St. John, Indiana. Family-owned breakfast and lunch. See the menu and hours.',home)
 jump=''.join(f'<a href="#{t["id"]}">{e(t["name"])}</a>' for t in TABS)

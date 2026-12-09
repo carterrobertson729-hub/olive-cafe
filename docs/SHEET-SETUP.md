@@ -49,12 +49,12 @@ Send the owner the sheet link (Editor access) and `docs/OWNER-GUIDE.md`. The Net
 only secret and it lives inside the sheet's script. Do not share it anywhere else.
 
 ## Notes and limits
-- The sheet controls: the whole menu, prices, descriptions, group notes, which items show on the home page,
-  phone, address, hours, Facebook link and the banner message. Photos and the About text are not in the sheet
+- The sheet controls: the whole menu, prices, descriptions, group notes, phone, address, hours, Facebook link, the banner message, and the home page About paragraph and quote. Photos and the About text are not in the sheet
   (changing those is a paid edit by you).
 - Deleting a row removes the item. A row with a blank Item or blank Menu section is ignored.
 - The menu tabs on the site follow the order the sections first appear in the Menu tab.
-- The home page shows up to 3 sections that have items marked Y in "Show on home page", up to 4 items each.
+- The home page's About us paragraph and quote come from the `about_home`, `quote` and `quote_by` rows of the Info tab. If those rows are missing, the saved text is used.
+- An older sheet may still have a "Show on home page (Y)" column in the Menu tab. It is ignored and can be left alone or deleted.
 - Keep the first column of the Info tab and the three tab names exactly as they are.
 - Hours rows look like `Monday | 7:00 am | 3:00 pm`. For a closed day write `Monday | |`.
 - If an update does not show, open the Netlify Deploys page: it shows the build log, and a line like

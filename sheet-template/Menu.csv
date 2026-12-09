@@ -1,108 +1,108 @@
-Menu section,"Group (heading on the page, can be blank)",Item,Price,Description,Show on home page (Y)
-Breakfast,Eggs & House Specialties,2 Eggs,$9,"With ham, Italian sausage, bacon, sausage links, sausage patties or corned beef hash (extra charge for hash)",
-Breakfast,Eggs & House Specialties,Hash Stack,$11,"Hash browns topped with bacon, sausage, scrambled eggs, gravy and cheese, with cinnamon toast",Y
-Breakfast,Eggs & House Specialties,Lumberjack,$13,"Two eggs, two bacon strips, two sausage links, sliced ham, hash browns and two slices of cinnamon swirl French toast",Y
-Breakfast,Eggs & House Specialties,Fully Loaded Biscuits & Gravy,$9,"Biscuits covered with house sausage gravy, topped with cheddar cheese and bacon bits",Y
-Breakfast,Eggs & House Specialties,Cinnamon Swirl Slammer,$9,"Sausage, egg and cheese on cinnamon swirl French toast",Y
-Breakfast,Eggs & House Specialties,Steak & Eggs,,,
-Breakfast,Eggs & House Specialties,Country-Fried Steak & Eggs,,With gravy,
-Breakfast,Eggs & House Specialties,Chilaquiles,,,
-Breakfast,Benedicts,Classic Benedict,$11,"Two poached eggs with ham on an English muffin, with hollandaise",
-Breakfast,Benedicts,Irish Benedict,$11,"Two poached eggs with corned beef hash and Swiss on an English muffin, with hollandaise",
-Breakfast,Benedicts,Country Benedict,$11,"Two poached eggs with sausage patties on a biscuit, topped with country gravy",
-Breakfast,Omelettes & Skillets,Denver,$11,"Ham, onion, green pepper and American cheese",
-Breakfast,Omelettes & Skillets,Greek,$11,"Gyro meat, onion, tomato, feta and tzatziki",
-Breakfast,Omelettes & Skillets,Spinach & Feta,$10,Fresh spinach and crumbled feta,
-Breakfast,Omelettes & Skillets,Garden,$11,"Onion, tomato, green pepper, zucchini, mushroom, spinach, broccoli and Swiss",
-Breakfast,Omelettes & Skillets,Texas,,"Chorizo, jalapeño, onion, tomato and cheddar",
-Breakfast,Omelettes & Skillets,Steak,,"Skirt steak, blue cheese, peppers, onions and tomato",
-Breakfast,Omelettes & Skillets,Country,,"Country-fried steak, sausage gravy and American cheese",
-Breakfast,Omelettes & Skillets,Irish,,Corned beef hash and Swiss,
-Breakfast,Omelettes & Skillets,Meat Lovers,,"Ham, bacon, sausage and American cheese",
-Breakfast,From the Griddle,Cinnamon Swirl French Toast Combo,$11,Home-style cinnamon swirl French toast,
-Breakfast,From the Griddle,Chicken & Waffles,$12,,
-Breakfast,From the Griddle,Buttermilk Pancakes,,,
-Breakfast,From the Griddle,Waffles,,,
-Breakfast,From the Griddle,Crepes,,Strawberry or banana Nutella,
-Breakfast,From the Griddle,Stuffed French Toast,,,
-Breakfast,Sandwiches & Lighter Fare,"Egg, Bacon & Cheese Croissant",$10,Served with hash browns,
-Breakfast,Sandwiches & Lighter Fare,Egg & Pepper Sandwich,$10,"Three scrambled eggs, green peppers and mozzarella on a sub roll, with hash browns or home fries",
-Breakfast,Sandwiches & Lighter Fare,Breakfast Burrito,,"Three eggs, chorizo, onion, tomato, jalapeño, pepper and mozzarella in a flour tortilla with mild red salsa, with hash browns, home fries, or rice and beans",
-Breakfast,Sandwiches & Lighter Fare,Ham & Egg Quesadilla,,"Ham, scrambled egg, onion and green peppers, with hash browns or home fries",
-Breakfast,Sandwiches & Lighter Fare,Oatmeal,$4,"Add strawberry, banana or blueberry for an extra charge",
-Breakfast,Sandwiches & Lighter Fare,Egg White Delight,$9,,
-Breakfast,Sandwiches & Lighter Fare,Avocado Toast,,,
-Breakfast,Weekday Breakfast Special,Monday to Friday Special,$9,"Two eggs, choice of bacon, sausage or ham, choice of potato, and toast or a pancake",
-Breakfast,$5 Student Breakfasts,Breakfast #1,,"1 pancake, 1 egg, 1 bacon, 1 sausage link",
-Breakfast,$5 Student Breakfasts,Breakfast #2,,"1 French toast, 1 egg, 1 bacon, 1 sausage link",
-Breakfast,$5 Student Breakfasts,Breakfast #3,,"1/2 waffle, 1 egg, 1 bacon, 1 sausage link",
-Breakfast,$5 Student Breakfasts,Breakfast #4,,"2 eggs, hash browns, 1 bacon, 1 sausage link",
-Breakfast,Kids Breakfast,Two Eggs Any Style,,With bacon or sausage,
-Breakfast,Kids Breakfast,Mickey Mouse Pancake,,With bacon or sausage,
-Breakfast,Kids Breakfast,Thick Cut French Toast,,With bacon or sausage,
-Lunch,Chicken Sandwiches,California Chicken,$12,"Grilled chicken with bacon, avocado and cheddar",Y
-Lunch,Chicken Sandwiches,Classic Chicken,$11,"Grilled chicken breast with lettuce, tomato and mayo",Y
-Lunch,Classic Sandwiches & Clubs,Classic BLT,$9,,Y
-Lunch,Classic Sandwiches & Clubs,Classic Tuna,$9,,Y
-Lunch,Classic Sandwiches & Clubs,Tuna Melt,,,
-Lunch,Classic Sandwiches & Clubs,Chicken Salad,,,
-Lunch,Classic Sandwiches & Clubs,Egg Salad,,,
-Lunch,Classic Sandwiches & Clubs,Turkey,,,
-Lunch,Classic Sandwiches & Clubs,Ham,,,
-Lunch,Classic Sandwiches & Clubs,Grilled Cheese,,,
-Lunch,Classic Sandwiches & Clubs,Ham & Cheese,,,
-Lunch,Classic Sandwiches & Clubs,"Turkey, Bacon & Swiss Club",,,
-Lunch,Classic Sandwiches & Clubs,BLT Club,,,
-Lunch,Hot Sandwiches & Specialties,Italian Beef,,,
-Lunch,Hot Sandwiches & Specialties,Reuben,,"Corned beef, sauerkraut and melted Swiss on rye",
-Lunch,Hot Sandwiches & Specialties,Gyros Sandwich,,"Gyro meat, onion, tomato and tzatziki on pita",
-Lunch,Hot Sandwiches & Specialties,Philly Cheesesteak,,"Thinly sliced steak or grilled chicken with peppers, onions, mozzarella and mushrooms",
-Lunch,Hot Sandwiches & Specialties,Chipotle Cheese Steak,,"Steak or chicken with peppers, onions and mozzarella, with chipotle mayo",
-Lunch,Hot Sandwiches & Specialties,Chorizo Cheese Steak,,"With poblano pepper, avocado and chipotle mayo",
-Lunch,$5 Student Lunch,2 Tacos,,"Chicken, pork or beef",
-Lunch,$5 Student Lunch,Hamburger & Fries,,,
-Lunch,$5 Student Lunch,2 Hot Dogs & Fries,,,
-Lunch,$5 Student Lunch,Grilled Cheese & Fries,,,
-Lunch,$5 Student Lunch,Walking Taco,,,
-Lunch,$5 Student Lunch,Cheese Fries,,,
-Lunch,$5 Student Lunch,Chili Cheese Fries,,,
-Lunch,$5 Student Lunch,Slice of Pizza,,,
-Lunch,$5 Student Lunch,Cheese Sticks,,,
-Lunch,$5 Student Lunch,Onion Rings,,,
-Lunch,$5 Student Lunch,Nachos & Cheese,,,
-Lunch,$5 Student Lunch,Chicken Tenders,,,
-Lunch,$5 Student Lunch,Cheese Quesadilla,,,
-Lunch,$5 Student Lunch,1/2 Salad & Soup,,,
-Lunch,$5 Student Lunch,Pizza Bites,,,
-Lunch,$5 Student Lunch,1/2 Wrap & Fries,,,
-Lunch,$5 Student Lunch,1/2 Sandwich & Fries,,,
-Lunch,$5 Student Lunch,Spaghetti,,,
-Lunch,$5 Student Lunch,Corn Dogs & Fries,,,
-Lunch,$5 Student Lunch,Cheese Curds,,,
-Lunch,$5 Student Lunch,Taquitos,,,
-Lunch,Kids Lunch,Chicken Tenders (2),,With fruit or fries,
-Lunch,Kids Lunch,Grilled Cheese,,With fruit or fries,
-Lunch,Kids Lunch,Hamburger,,With fruit or fries,
-Lunch,Kids Lunch,Hot Dog,,With fruit or fries,
-Dinners,,Lake Perch,$12,Fried or grilled,Y
-Dinners,,Cod,$12,Fried or grilled,Y
-Dinners,,Grilled Salmon,$13,,Y
-Dinners,,Grilled Tilapia,$12,,Y
-Dinners,,Jumbo Fried Shrimp,$12,Breaded and fried,
-Dinners,,Butt Steak Dinner,$12,,
-Dinners,,Buffalo Chicken Tenders,$11,,
-Dinners,,Ribeye,$17,,
-Dinners,,Skirt Steak,$15,,
-Dinners,,Barbecue Ribs,$12,,
-Dinners,,Chicken Parmesan,$12,,
-Dinners,,Pork Chops,$12,Fried or grilled,
-Drinks,,Coffee or Hot Tea,$2.50,Caffeinated or decaf,
-Drinks,,Tazo Premium Hot Tea,$2.50,,
-Drinks,,Soft Drinks,$2.50,Coca-Cola products,
-Drinks,,Fruit Juice,$2.50,"Orange, tomato or apple",
-Drinks,,Lemonade or Fresh Brewed Iced Tea,$2.50,,
-Drinks,,Milk,$2.50,,
-Drinks,,Chocolate Milk or Hot Chocolate,$3,,
-Drinks,,"Mexican Sodas, Jarritos",$2.75,,
-Drinks,,Horchata,$2.75,,
-Drinks,,Milk Shakes,$3,"Strawberry, chocolate, Oreo Mint, turtle or Reese's",
+Menu section,"Group (heading on the page, can be blank)",Item,Price,Description
+Breakfast,Eggs & House Specialties,2 Eggs,$9,"With ham, Italian sausage, bacon, sausage links, sausage patties or corned beef hash (extra charge for hash)"
+Breakfast,Eggs & House Specialties,Hash Stack,$11,"Hash browns topped with bacon, sausage, scrambled eggs, gravy and cheese, with cinnamon toast"
+Breakfast,Eggs & House Specialties,Lumberjack,$13,"Two eggs, two bacon strips, two sausage links, sliced ham, hash browns and two slices of cinnamon swirl French toast"
+Breakfast,Eggs & House Specialties,Fully Loaded Biscuits & Gravy,$9,"Biscuits covered with house sausage gravy, topped with cheddar cheese and bacon bits"
+Breakfast,Eggs & House Specialties,Cinnamon Swirl Slammer,$9,"Sausage, egg and cheese on cinnamon swirl French toast"
+Breakfast,Eggs & House Specialties,Steak & Eggs,,
+Breakfast,Eggs & House Specialties,Country-Fried Steak & Eggs,,With gravy
+Breakfast,Eggs & House Specialties,Chilaquiles,,
+Breakfast,Benedicts,Classic Benedict,$11,"Two poached eggs with ham on an English muffin, with hollandaise"
+Breakfast,Benedicts,Irish Benedict,$11,"Two poached eggs with corned beef hash and Swiss on an English muffin, with hollandaise"
+Breakfast,Benedicts,Country Benedict,$11,"Two poached eggs with sausage patties on a biscuit, topped with country gravy"
+Breakfast,Omelettes & Skillets,Denver,$11,"Ham, onion, green pepper and American cheese"
+Breakfast,Omelettes & Skillets,Greek,$11,"Gyro meat, onion, tomato, feta and tzatziki"
+Breakfast,Omelettes & Skillets,Spinach & Feta,$10,Fresh spinach and crumbled feta
+Breakfast,Omelettes & Skillets,Garden,$11,"Onion, tomato, green pepper, zucchini, mushroom, spinach, broccoli and Swiss"
+Breakfast,Omelettes & Skillets,Texas,,"Chorizo, jalapeño, onion, tomato and cheddar"
+Breakfast,Omelettes & Skillets,Steak,,"Skirt steak, blue cheese, peppers, onions and tomato"
+Breakfast,Omelettes & Skillets,Country,,"Country-fried steak, sausage gravy and American cheese"
+Breakfast,Omelettes & Skillets,Irish,,Corned beef hash and Swiss
+Breakfast,Omelettes & Skillets,Meat Lovers,,"Ham, bacon, sausage and American cheese"
+Breakfast,From the Griddle,Cinnamon Swirl French Toast Combo,$11,Home-style cinnamon swirl French toast
+Breakfast,From the Griddle,Chicken & Waffles,$12,
+Breakfast,From the Griddle,Buttermilk Pancakes,,
+Breakfast,From the Griddle,Waffles,,
+Breakfast,From the Griddle,Crepes,,Strawberry or banana Nutella
+Breakfast,From the Griddle,Stuffed French Toast,,
+Breakfast,Sandwiches & Lighter Fare,"Egg, Bacon & Cheese Croissant",$10,Served with hash browns
+Breakfast,Sandwiches & Lighter Fare,Egg & Pepper Sandwich,$10,"Three scrambled eggs, green peppers and mozzarella on a sub roll, with hash browns or home fries"
+Breakfast,Sandwiches & Lighter Fare,Breakfast Burrito,,"Three eggs, chorizo, onion, tomato, jalapeño, pepper and mozzarella in a flour tortilla with mild red salsa, with hash browns, home fries, or rice and beans"
+Breakfast,Sandwiches & Lighter Fare,Ham & Egg Quesadilla,,"Ham, scrambled egg, onion and green peppers, with hash browns or home fries"
+Breakfast,Sandwiches & Lighter Fare,Oatmeal,$4,"Add strawberry, banana or blueberry for an extra charge"
+Breakfast,Sandwiches & Lighter Fare,Egg White Delight,$9,
+Breakfast,Sandwiches & Lighter Fare,Avocado Toast,,
+Breakfast,Weekday Breakfast Special,Monday to Friday Special,$9,"Two eggs, choice of bacon, sausage or ham, choice of potato, and toast or a pancake"
+Breakfast,$5 Student Breakfasts,Breakfast #1,,"1 pancake, 1 egg, 1 bacon, 1 sausage link"
+Breakfast,$5 Student Breakfasts,Breakfast #2,,"1 French toast, 1 egg, 1 bacon, 1 sausage link"
+Breakfast,$5 Student Breakfasts,Breakfast #3,,"1/2 waffle, 1 egg, 1 bacon, 1 sausage link"
+Breakfast,$5 Student Breakfasts,Breakfast #4,,"2 eggs, hash browns, 1 bacon, 1 sausage link"
+Breakfast,Kids Breakfast,Two Eggs Any Style,,With bacon or sausage
+Breakfast,Kids Breakfast,Mickey Mouse Pancake,,With bacon or sausage
+Breakfast,Kids Breakfast,Thick Cut French Toast,,With bacon or sausage
+Lunch,Chicken Sandwiches,California Chicken,$12,"Grilled chicken with bacon, avocado and cheddar"
+Lunch,Chicken Sandwiches,Classic Chicken,$11,"Grilled chicken breast with lettuce, tomato and mayo"
+Lunch,Classic Sandwiches & Clubs,Classic BLT,$9,
+Lunch,Classic Sandwiches & Clubs,Classic Tuna,$9,
+Lunch,Classic Sandwiches & Clubs,Tuna Melt,,
+Lunch,Classic Sandwiches & Clubs,Chicken Salad,,
+Lunch,Classic Sandwiches & Clubs,Egg Salad,,
+Lunch,Classic Sandwiches & Clubs,Turkey,,
+Lunch,Classic Sandwiches & Clubs,Ham,,
+Lunch,Classic Sandwiches & Clubs,Grilled Cheese,,
+Lunch,Classic Sandwiches & Clubs,Ham & Cheese,,
+Lunch,Classic Sandwiches & Clubs,"Turkey, Bacon & Swiss Club",,
+Lunch,Classic Sandwiches & Clubs,BLT Club,,
+Lunch,Hot Sandwiches & Specialties,Italian Beef,,
+Lunch,Hot Sandwiches & Specialties,Reuben,,"Corned beef, sauerkraut and melted Swiss on rye"
+Lunch,Hot Sandwiches & Specialties,Gyros Sandwich,,"Gyro meat, onion, tomato and tzatziki on pita"
+Lunch,Hot Sandwiches & Specialties,Philly Cheesesteak,,"Thinly sliced steak or grilled chicken with peppers, onions, mozzarella and mushrooms"
+Lunch,Hot Sandwiches & Specialties,Chipotle Cheese Steak,,"Steak or chicken with peppers, onions and mozzarella, with chipotle mayo"
+Lunch,Hot Sandwiches & Specialties,Chorizo Cheese Steak,,"With poblano pepper, avocado and chipotle mayo"
+Lunch,$5 Student Lunch,2 Tacos,,"Chicken, pork or beef"
+Lunch,$5 Student Lunch,Hamburger & Fries,,
+Lunch,$5 Student Lunch,2 Hot Dogs & Fries,,
+Lunch,$5 Student Lunch,Grilled Cheese & Fries,,
+Lunch,$5 Student Lunch,Walking Taco,,
+Lunch,$5 Student Lunch,Cheese Fries,,
+Lunch,$5 Student Lunch,Chili Cheese Fries,,
+Lunch,$5 Student Lunch,Slice of Pizza,,
+Lunch,$5 Student Lunch,Cheese Sticks,,
+Lunch,$5 Student Lunch,Onion Rings,,
+Lunch,$5 Student Lunch,Nachos & Cheese,,
+Lunch,$5 Student Lunch,Chicken Tenders,,
+Lunch,$5 Student Lunch,Cheese Quesadilla,,
+Lunch,$5 Student Lunch,1/2 Salad & Soup,,
+Lunch,$5 Student Lunch,Pizza Bites,,
+Lunch,$5 Student Lunch,1/2 Wrap & Fries,,
+Lunch,$5 Student Lunch,1/2 Sandwich & Fries,,
+Lunch,$5 Student Lunch,Spaghetti,,
+Lunch,$5 Student Lunch,Corn Dogs & Fries,,
+Lunch,$5 Student Lunch,Cheese Curds,,
+Lunch,$5 Student Lunch,Taquitos,,
+Lunch,Kids Lunch,Chicken Tenders (2),,With fruit or fries
+Lunch,Kids Lunch,Grilled Cheese,,With fruit or fries
+Lunch,Kids Lunch,Hamburger,,With fruit or fries
+Lunch,Kids Lunch,Hot Dog,,With fruit or fries
+Dinners,,Lake Perch,$12,Fried or grilled
+Dinners,,Cod,$12,Fried or grilled
+Dinners,,Grilled Salmon,$13,
+Dinners,,Grilled Tilapia,$12,
+Dinners,,Jumbo Fried Shrimp,$12,Breaded and fried
+Dinners,,Butt Steak Dinner,$12,
+Dinners,,Buffalo Chicken Tenders,$11,
+Dinners,,Ribeye,$17,
+Dinners,,Skirt Steak,$15,
+Dinners,,Barbecue Ribs,$12,
+Dinners,,Chicken Parmesan,$12,
+Dinners,,Pork Chops,$12,Fried or grilled
+Drinks,,Coffee or Hot Tea,$2.50,Caffeinated or decaf
+Drinks,,Tazo Premium Hot Tea,$2.50,
+Drinks,,Soft Drinks,$2.50,Coca-Cola products
+Drinks,,Fruit Juice,$2.50,"Orange, tomato or apple"
+Drinks,,Lemonade or Fresh Brewed Iced Tea,$2.50,
+Drinks,,Milk,$2.50,
+Drinks,,Chocolate Milk or Hot Chocolate,$3,
+Drinks,,"Mexican Sodas, Jarritos",$2.75,
+Drinks,,Horchata,$2.75,
+Drinks,,Milk Shakes,$3,"Strawberry, chocolate, Oreo Mint, turtle or Reese's"
