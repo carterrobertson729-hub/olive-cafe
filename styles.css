@@ -228,3 +228,4 @@ html:not(.js) .revnav{display:none}
 .revnav button:hover{background:var(--olive-d);color:#fff}
 .rcount{font:15px Arial,sans-serif;color:var(--mute);min-width:56px;text-align:center}
 @media(max-width:860px){.revgrid{grid-template-columns:1fr;gap:28px}.revimg{aspect-ratio:4/3}.revtext h2{font-size:32px}.slide blockquote{font-size:18px}}
+.quoteband{border-bottom:2px solid #a39f78}
