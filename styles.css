@@ -229,3 +229,43 @@ html:not(.js) .revnav{display:none}
 .rcount{font:15px Arial,sans-serif;color:var(--mute);min-width:56px;text-align:center}
 @media(max-width:860px){.revgrid{grid-template-columns:1fr;gap:28px}.revimg{aspect-ratio:4/3}.revtext h2{font-size:32px}.slide blockquote{font-size:18px}}
 .quoteband{border-bottom:2px solid #a39f78}
+
+/* Order Online page and header button */
+.rt{justify-self:end;display:flex;gap:10px;align-items:center}
+.orderbtn{font:700 16px Arial,sans-serif;background:var(--olive);color:#fff;border:1px solid var(--olive-d);padding:8px 20px;border-radius:999px;cursor:pointer;text-decoration:none;display:inline-block}
+.orderbtn:hover{background:var(--olive-d);color:#fff}
+.top .call{border-radius:999px}
+.btn.pill{border-radius:999px}
+.ohero{background:var(--sage);border-bottom:2px solid #a39f78;padding:46px 0}
+.ogrid{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+.ohero h1{font-size:50px;margin:0 0 14px}.olead{font-size:21px;line-height:1.55;margin:0 0 20px;max-width:26em}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin:0}.pills span,.pills a{font:700 14px Arial,sans-serif;border:1.5px solid var(--olive-d);border-radius:999px;padding:7px 16px;color:var(--olive-d);background:#f2f5e2;text-decoration:none}
+.pills a:hover{background:var(--olive-d);color:#fff}
+.oimg{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border:1px solid var(--ink);display:block}
+.osec{padding:52px 20px 36px;text-align:center}.osec h2{font-size:34px;margin:0 0 8px}.osub{font-size:18px;color:var(--mute);margin:0 0 26px}
+.svcgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:left}
+.svc{display:flex;align-items:center;gap:16px;text-decoration:none;color:var(--ink);background:#fffdf3;border:1.5px solid var(--olive-d);border-radius:22px;padding:18px}
+a.svc:hover{background:var(--sage)}
+.brand{flex:none;width:68px;height:68px;border-radius:50%;background:#fff;border:1px solid rgba(0,0,0,.14);overflow:hidden;display:block}
+.brand img{width:100%;height:100%;display:block;object-fit:cover}
+.stx{flex:1}.stx b{display:block;font:700 19px Arial,sans-serif}.stx small{display:block;font:14.5px Arial,sans-serif;color:var(--mute);margin-top:3px}
+.go{font:700 14px Arial,sans-serif;background:var(--olive);color:#fff;border-radius:999px;padding:9px 16px;white-space:nowrap}
+a.svc:hover .go{background:var(--olive-d)}
+.svc.off .go{background:#8d8f7a}
+.fnote{font-size:14px;color:var(--mute);margin:18px 0 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:22px}
+.num{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--olive);color:#fff;font:700 26px 'Playfair Display',Georgia,serif;margin:0 auto 14px}
+.step h3{font-size:22px;margin:0 0 6px}.step p{margin:0;font-size:16.5px;line-height:1.55;color:var(--ink)}
+.oideas{background:var(--sage);border-top:2px solid #a39f78;border-bottom:2px solid #a39f78;padding:48px 0;margin-top:20px;text-align:center}
+.oideas h2{font-size:34px;margin:0 0 8px}
+.pcols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;text-align:left;margin-top:8px}
+.pcol h3{font-size:26px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid #a39f78}
+.pcol ul{list-style:none;margin:0;padding:0}.pcol li{padding:0 0 14px}
+.pcol b{display:block;font:700 17px Arial,sans-serif}.pcol span{display:block;font:15px/1.4 Arial,sans-serif;color:var(--mute);margin-top:3px}
+.direct2{display:grid;grid-template-columns:1fr 1fr;margin-top:26px}
+.dcol{padding:6px 30px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}.dcol+.dcol{border-left:1px solid #a39f78}
+.dcol h3{font-size:26px;margin:0 0 8px}.dcol p{margin:0 0 14px;font-size:18px;line-height:1.5}.dcol p:last-child{margin-bottom:0}
+@media(max-width:860px){.ogrid{grid-template-columns:1fr;gap:24px}.ohero{padding:32px 0}.ohero h1{font-size:38px}.olead{font-size:18px}.oimg{aspect-ratio:4/3}
+.svcgrid,.direct2{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:22px}.pcols{grid-template-columns:1fr;gap:26px}.osec h2,.oideas h2{font-size:28px}
+.svc{flex-wrap:wrap}.go{margin-left:84px}.dcol+.dcol{border-left:0;border-top:1px solid #a39f78;padding-top:26px}}
+@media(max-width:760px){.top{grid-template-columns:1fr auto auto}.rt{grid-column:2;grid-row:1}.burger{grid-column:3;grid-row:1}.top .call{display:none}.orderbtn{padding:7px 14px;font-size:15px}}

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "doordash",
+  "name": "DoorDash",
+  "desc": "Delivery or pickup",
+  "logo": "doordash",
+  "zoom": 1.45,
+  "url": ""
+ },
+ {
+  "id": "grubhub",
+  "name": "Grubhub",
+  "desc": "Delivery or pickup",
+  "logo": "grubhub",
+  "zoom": 1.0,
+  "url": ""
+ },
+ {
+  "id": "direct",
+  "name": "Online Ordering by DoorDash",
+  "desc": "Order direct from the cafe",
+  "logo": "direct",
+  "zoom": 0.92,
+  "url": ""
+ },
+ {
+  "id": "seamless",
+  "name": "Seamless",
+  "desc": "Delivery or pickup",
+  "logo": "seamless",
+  "zoom": 1.0,
+  "url": ""
+ }
+]

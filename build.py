@@ -33,7 +33,7 @@ def page(fn,title,desc,body):
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css"></head><body>
 <div class="sitehead"><header class="top"><a class="logo" href="index.html">{OLIVE}<span>The Olive Cafe</span></a>
-<button class="burger" aria-expanded="false">Menu</button><nav>{nav}</nav><a class="call" href="tel:{S['tel']}">{S['phone']}</a></header>
+<button class="burger" aria-expanded="false">Menu</button><nav>{nav}</nav><div class="rt"><a class="orderbtn" href="order.html">Order Online</a><a class="call" href="tel:{S['tel']}">{S['phone']}</a></div></header>
 <div class="check"></div></div>
 {ann}{body}
 <footer><div class="wrap fgrid"><div><b>The Olive Cafe</b><br>{S['addr1']}<br>{S['city']}<br><a href="tel:{S['tel']}">{S['phone']}</a></div>
@@ -107,6 +107,39 @@ about=f'''<section class="phead"><div class="wrap"><h1>About</h1></div></section
 <p>You will find us at 8412 Wicker Ave. Stop in, or call <a href="tel:{S['tel']}">{S['phone']}</a>.</p>
 <h2 class="ph2">Photos</h2><div class="gallery">{gal}</div></div>'''
 page('about.html','About | The Olive Cafe, St. John, IN','About The Olive Cafe, a family-owned breakfast and lunch cafe on Wicker Ave in St. John, Indiana. Photos of the food and dining room.',about)
+# ---- Order Online page. Service links live in content/order.json (an empty url shows "Link coming soon").
+OR=json.load(open('content/order.json'))
+def svc(s):
+    inner=f'<span class="brand"><img src="logos/{s["logo"]}.png" alt="" style="transform:scale({s.get("zoom",1)})"></span><span class="stx"><b>{e(s["name"])}</b><small>{e(s["desc"])}</small></span>'
+    if s.get('url'): return f'<a class="svc" href="{e(s["url"])}" target="_blank" rel="noopener">{inner}<span class="go">Order now &rarr;</span></a>'
+    return f'<div class="svc off">{inner}<span class="go">Link coming soon</span></div>'
+def find(n):
+    for t in TABS:
+        for g in t['groups']:
+            for i in g['items']:
+                if i['name']==n: return i
+IDEAS=[('Breakfast',['Hash Stack','Classic Benedict','Cinnamon Swirl French Toast Combo']),('Lunch',['California Chicken','Reuben','Philly Cheesesteak']),('Dinner',['Lake Perch','Ribeye','Grilled Salmon'])]
+pcols=''
+for title,names in IDEAS:
+    its=[find(n) for n in names];its=[x for x in its if x]
+    if its: pcols+=f'<div class="pcol"><h3>{title}</h3><ul>'+''.join(f'<li><b>{e(x["name"])}</b>'+(f'<span>{e(x["desc"])}</span>' if x['desc'] else '')+'</li>' for x in its)+'</ul></div>'
+STEPS=[('1','Pick a service','Choose one of the services below.'),('2','Choose your food','Browse the cafe\'s menu there and add what you want.'),('3','Delivery or pickup','Have it brought to you, or pick it up at the cafe.')]
+steps=''.join(f'<div class="step"><span class="num">{a}</span><h3>{b2}</h3><p>{c}</p></div>' for a,b2,c in STEPS)
+ideas=f'<section class="oideas"><div class="wrap"><h2>Not sure what to order?</h2><p class="osub">A few ideas from the menu.</p><div class="pcols">{pcols}</div><p class="osub" style="margin:26px 0 0"><a class="more" href="menu.html">See the full menu &rarr;</a></p></div></section>' if pcols else ''
+order_html=f'''<section class="ohero"><div class="wrap ogrid"><div><h1>Order Online</h1>
+<p class="olead">Breakfast and lunch from the Olive Cafe, brought to your door or ready for pickup.</p>
+<p class="pills"><span>Delivery</span><span>Pickup</span><a href="visit.html">Hours &amp; directions</a></p></div>
+<img class="oimg" src="photos/breakfastplate.jpg" alt="Eggs, bacon, sausage and hash browns"></div></section>
+<section class="wrap osec"><h2>Choose a service</h2><p class="osub">Pick where you like to order. You will be taken to the cafe's page on that service.</p>
+<div class="svcgrid">{"".join(svc(s) for s in OR)}</div>
+<p class="fnote">Fees and prices may be different from in the cafe. Delivery and pickup are handled by these services.</p></section>
+{DIV}
+<section class="wrap osec"><h2>How it works</h2><div class="steps">{steps}</div></section>
+{ideas}
+<section class="wrap osec"><h2>Prefer to order direct?</h2><div class="direct2">
+<div class="dcol"><h3>Call us</h3><p>Ask about pickup, or order over the phone.</p><p><a class="orderbtn" href="tel:{S['tel']}">{S['phone']}</a></p></div>
+<div class="dcol"><h3>Stop by</h3><p>{S['addr1']}<br>{S['city']}</p><p><a class="btn alt pill" href="visit.html">Hours &amp; directions</a></p></div></div></section>'''
+page('order.html','Order Online | The Olive Cafe, St. John, IN','Order breakfast and lunch from The Olive Cafe in St. John, Indiana for delivery or pickup.',order_html)
 q=S['map'].replace(' ','+')
 visit=f'''<section class="phead"><div class="wrap"><h1>Visit</h1></div></section><div class="wrap two"><div><h2>Hours</h2>{hours()}<h2>Where we are</h2><p>{S['addr1']}<br>{S['city']}<br><a class="phone" href="tel:{S['tel']}">{S['phone']}</a></p></div>
 <div><div class="vph"><img src="photos/exterior.jpg" alt="The Olive Cafe from the parking lot"><img src="photos/booths.jpg" alt="Dining room with booths"></div><iframe class="map" title="Map" loading="lazy" src="https://www.google.com/maps?q={q}&output=embed"></iframe></div></div>'''
