@@ -5,7 +5,7 @@
   "desc": "Delivery or pickup",
   "logo": "doordash",
   "zoom": 1.45,
-  "url": ""
+  "url": "https://www.doordash.com/store/the-olive-cafe-saint-john-46101993/"
  },
  {
   "id": "grubhub",
@@ -13,7 +13,7 @@
   "desc": "Delivery or pickup",
   "logo": "grubhub",
   "zoom": 1.0,
-  "url": ""
+  "url": "https://www.grubhub.com/restaurant/olive-cafe-8412-wicker-ave-saint-john/7625880"
  },
  {
   "id": "direct",
@@ -21,7 +21,7 @@
   "desc": "Order direct from the cafe",
   "logo": "direct",
   "zoom": 0.92,
-  "url": ""
+  "url": "https://order.online/store/-46101993/?delivery=true"
  },
  {
   "id": "seamless",
@@ -29,6 +29,6 @@
   "desc": "Delivery or pickup",
   "logo": "seamless",
   "zoom": 1.0,
-  "url": ""
+  "url": "https://www.seamless.com/menu/olive-cafe-8412-wicker-ave-saint-john/7625880"
  }
 ]
