@@ -269,3 +269,4 @@ a.svc:hover .go{background:var(--olive-d)}
 .svcgrid,.direct2{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:22px}.pcols{grid-template-columns:1fr;gap:26px}.osec h2,.oideas h2{font-size:28px}
 .svc{flex-wrap:wrap}.go{margin-left:84px}.dcol+.dcol{border-left:0;border-top:1px solid #a39f78;padding-top:26px}}
 @media(max-width:760px){.top{grid-template-columns:1fr auto auto}.rt{grid-column:2;grid-row:1}.burger{grid-column:3;grid-row:1}.top .call{display:none}.orderbtn{padding:7px 14px;font-size:15px}}
+@media(min-width:761px){.aboutus{grid-template-columns:1fr 1.1fr}.aboutus>:last-child{order:-1}}
