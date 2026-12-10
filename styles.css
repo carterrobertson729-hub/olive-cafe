@@ -45,7 +45,7 @@ footer{background:var(--sage);border-top:1px solid var(--line);padding:28px 0;fo
 h1{font-weight:700;color:var(--olive);-webkit-text-stroke:1.6px var(--ink);paint-order:stroke fill;letter-spacing:.2px}
 h2{font-weight:600}
 .logo{font-weight:600}
-.check{height:4px;background:var(--red);border:0}
+.check{height:4px;background:var(--olive-d);border:0}
 .olive{display:none}
 .hero{background:var(--sage)}
 .btn,nav a.call{border-radius:0}
